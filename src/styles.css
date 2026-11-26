@@ -685,3 +685,6 @@ button.badge:hover{transform:translateY(-5px);border-color:var(--fg)}
 .medal-groups .mg{display:flex;flex-direction:column}
 .medal-groups .badges{flex:1;align-items:stretch;align-content:stretch}
 .medal-groups .badge{justify-content:flex-start}
+/* imagem ampliada (certificados e badges): cabe na tela e não estica além do tamanho real */
+.lightbox{background:var(--bg2);display:flex;justify-content:center}
+.lightbox img{width:auto;max-width:100%;max-height:72vh;object-fit:contain}
