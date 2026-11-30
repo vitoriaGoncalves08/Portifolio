@@ -2,7 +2,7 @@ import { NgTemplateOutlet } from '@angular/common';
 import { Component, ElementRef, inject, signal, viewChild } from '@angular/core';
 import { I18nService } from '../core/i18n.service';
 import { DATA } from '../data/portfolio.data';
-import { Cert } from '../models/portfolio.models';
+import { Badge, Cert } from '../models/portfolio.models';
 import { RevealDirective } from '../shared/reveal.directive';
 
 /**
@@ -10,7 +10,7 @@ import { RevealDirective } from '../shared/reveal.directive';
  * - Badges digitais (medalhas)
  * - Certificações (kind: 'certification'), no mesmo estilo de medalha das badges
  * - Certificados de cursos (kind: 'course')
- * Com link, badges e certificações abrem a credencial; cursos abrem a imagem ampliada.
+ * Com link, badges e certificações abrem a credencial; sem link (e nos cursos), abrem a imagem ampliada.
  */
 @Component({
   selector: 'app-certs',
@@ -31,9 +31,10 @@ import { RevealDirective } from '../shared/reveal.directive';
                 <ng-container *ngTemplateOutlet="medal; context: { $implicit: b }" />
               </a>
             } @else {
-              <div class="badge" appReveal="item" [revealIndex]="i">
+              <!-- sem link de verificação: abre a imagem da badge ampliada -->
+              <button type="button" class="badge click" appReveal="item" [revealIndex]="i" (click)="open(b)">
                 <ng-container *ngTemplateOutlet="medal; context: { $implicit: b }" />
-              </div>
+              </button>
             }
           }
           @for (s of slots; track $index) {
@@ -103,10 +104,10 @@ export class Certs {
   protected readonly slots = Array.from({ length: DATA.badgeSlots });
   protected readonly certifications = DATA.certs.filter((c) => c.kind === 'certification');
   protected readonly courses = DATA.certs.filter((c) => c.kind !== 'certification');
-  protected readonly selected = signal<Cert | null>(null);
+  protected readonly selected = signal<Cert | Badge | null>(null);
   private readonly dlg = viewChild.required<ElementRef<HTMLDialogElement>>('dlg');
 
-  protected open(c: Cert): void {
+  protected open(c: Cert | Badge): void {
     this.selected.set(c);
     this.dlg().nativeElement.showModal();
   }

@@ -623,7 +623,7 @@ export const DATA: PortfolioData = {
   /* Badges digitais (ex.: Credly). img: imagem da badge (png/svg) · url: link de verificação. */
   badges: [
     { t: 'AWS Partner: Technical Accreditation', ab: 'AWS', org: 'Amazon Web Services · 5h', date: 'Mar/2025', img: 'assets/badges/aws-technical-accredited.webp', url: 'https://www.credly.com/badges/c86f5925-1193-4916-bdfa-4706c6258b1e' },
-    { t: 'Google Cloud Computing Foundations: Cloud Computing Fundamentals', ab: 'GCP', org: 'Google Cloud', date: 'Out/2023', img: 'assets/badges/google-cloud-computing-fundamentals.webp', url: '' }
+    { t: 'Google Cloud Computing Foundations: Cloud Computing Fundamentals', ab: 'GCP', org: 'Google Cloud', date: 'Out/2023', img: 'assets/badges/google-cloud-computing-fundamentals.webp', url: 'https://www.skills.google/public_profiles/c527336d-917f-4982-a083-40e03664a136' }
   ],
   badgeSlots: 0, // espaços "próxima badge" (0 = nenhum)
 
