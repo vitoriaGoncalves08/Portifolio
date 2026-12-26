@@ -1004,7 +1004,7 @@ body.has-cursor .lp-log button{cursor:none}
 .lp-anchors rect{fill:var(--card);stroke:var(--fg);stroke-width:1.2;vector-effect:non-scaling-stroke}
 /* 1 · esboço: traço de lápis tremido se desenhando */
 [data-step="0"] .lp-sketch{opacity:1}
-[data-step="0"] .lp-sketch path{animation:lpSketch 2.6s ease forwards}
+[data-step="0"] .lp-sketch path{animation:lpSketch 1.8s ease forwards}
 @keyframes lpSketch{to{stroke-dashoffset:0}}
 /* 2 · grade: linhas-guia sobre o esboço */
 [data-step="1"] .lp-guides{opacity:1}
