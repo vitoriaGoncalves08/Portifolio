@@ -932,12 +932,18 @@ body.has-cursor .ide-tree button{cursor:none}
 .pro-facts .stats{grid-template-columns:repeat(2,1fr)}
 
 /* ===== da ideia ao vetor: construção da logo contada como git log ===== */
-/* painel dentro do Sobre, aberto pelo botão "Do papel ao vetor" */
+/* "sobre este portfólio": cartão embaixo do texto Profissional que apresenta a logo e abre a construção dela */
+.pro-brand{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;margin-top:30px;padding:22px 22px 22px 20px;
+  border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--card) 80%,transparent)}
+.pb-logo{height:62px;margin-top:2px}
+.pb-body{display:grid;gap:8px;justify-items:start}
+.pb-body p{margin:0;font-size:.95rem;line-height:1.6}
 .logo-process{display:block}
-.lp-toggle{display:inline-flex;align-items:center;gap:10px;margin-left:auto;padding:6px 8px 6px 16px;border:1px solid var(--line);border-radius:99px;background:var(--card);
+.lp-toggle{display:inline-flex;align-items:center;gap:10px;margin-top:6px;padding:6px 8px 6px 16px;border:1px solid var(--line);border-radius:99px;background:var(--card);
   color:var(--fg);font:600 .86rem var(--sans);cursor:pointer;box-shadow:0 14px 30px -24px rgba(0,0,0,.5);transition:border-color .3s,transform .3s}
 .lp-toggle:hover,.lp-toggle:focus-visible{border-color:var(--ac-t);transform:translateY(-2px)}
-.lp-tg-l{padding:6px 12px;border-radius:99px;background:var(--ac);color:var(--ac-fg);font-size:.72rem;font-weight:600}
+.lp-tg-c{font-size:.74rem;font-weight:400;color:var(--mut)}
+.lp-tg-l{padding:6px 12px;border-radius:99px;background:var(--ac);color:var(--ac-fg);font-size:.78rem;font-weight:600}
 .lp-toggle i{font-style:normal;width:16px;text-align:center;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 .lp-toggle.on i{transform:rotate(180deg)}
 .lp-body{display:grid;grid-template-rows:0fr;scroll-margin-top:90px;transition:grid-template-rows .75s cubic-bezier(.2,.7,.2,1)}
@@ -949,7 +955,7 @@ body.has-cursor .ide-tree button{cursor:none}
 .lp-head h3{margin:0 0 6px;font:700 clamp(1.6rem,3.4vw,2.4rem)/1.05 var(--disp);text-transform:uppercase}
 .lp-head .cmd{margin:0 0 12px}
 .lp-lead{margin:0;max-width:56ch;color:var(--mut)}
-@media (max-width:860px){.lp-toggle{width:100%;margin-left:0;justify-content:space-between}.lp-panel{margin-top:40px;padding-top:32px}}
+@media (max-width:860px){.pro-brand{grid-template-columns:1fr;gap:14px}.pb-logo{height:48px}.lp-toggle{width:100%;justify-content:space-between}.lp-panel{margin-top:40px;padding-top:32px}}
 @media (prefers-reduced-motion:reduce){.lp-body,.lp-panel,.lp-toggle i{transition:none}}
 .lp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:start}
 

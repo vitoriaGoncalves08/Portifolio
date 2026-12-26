@@ -2,6 +2,7 @@ import { Component, inject, signal } from '@angular/core';
 import { I18nService } from '../core/i18n.service';
 import { DATA } from '../data/portfolio.data';
 import { CountUpDirective } from '../shared/count-up.directive';
+import { Logo } from '../shared/logo';
 import { LogoProcess } from './logo-process';
 import { RevealDirective } from '../shared/reveal.directive';
 
@@ -10,14 +11,14 @@ type Tab = 'pro' | 'me';
 /**
  * Sobre, em duas abas:
  * - Profissional: texto, números e idiomas.
- * - Botão "Do papel ao vetor": abre, abaixo das abas, a construção da logo (app-logo-process).
+ * - No Profissional, "sobre este portfólio": apresenta a logo e abre, logo abaixo, a construção dela (app-logo-process).
  * - Pessoal: "Fora do código" como um mural no estilo Pinterest — um cartão por tema, com as fotos em colagem
  *   e, embaixo, o que o hobby traz para o código. Não abre nada ao clicar.
  * Fotos dos temas: DATA.hobbies[].photos (public/assets/personal).
  */
 @Component({
   selector: 'app-about',
-  imports: [CountUpDirective, RevealDirective, LogoProcess],
+  imports: [CountUpDirective, RevealDirective, Logo, LogoProcess],
   template: `
     <section id="about" class="sec">
       <div class="wrap">
@@ -29,24 +30,32 @@ type Tab = 'pro' | 'me';
             @for (t of tabs; track t) {
               <button type="button" role="tab" [id]="'about-tab-' + t" [attr.aria-controls]="'about-panel-' + t"
                       [attr.aria-selected]="tab() === t" [attr.tabindex]="tab() === t ? 0 : -1"
-                      (click)="tab.set(t)" (keydown.arrowright)="move(1)" (keydown.arrowleft)="move(-1)">
+                      (click)="setTab(t)" (keydown.arrowright)="move(1)" (keydown.arrowleft)="move(-1)">
                 {{ i18n.t(t === 'pro' ? 'about_tab_pro' : 'about_tab_me') }}
               </button>
             }
           </div>
           <code class="git mono" aria-hidden="true">$ git checkout <b>{{ i18n.t(tab() === 'pro' ? 'about_cmd_pro' : 'about_cmd_me') }}</b><i class="caret"></i></code>
-          <!-- abre, logo abaixo do Sobre, a construção da logo -->
-          <button type="button" class="lp-toggle" [class.on]="lp()" aria-controls="lp-body" [attr.aria-expanded]="lp()" (click)="toggleLp()">
-            <span class="lp-tg-t">{{ i18n.t('lp_title') }}</span>
-            <span class="lp-tg-l mono">{{ i18n.t(lp() ? 'lp_close' : 'lp_open') }}</span><i aria-hidden="true">↓</i>
-          </button>
         </div>
 
         @if (tab() === 'pro') {
-          <div class="tab-panel about-pro" role="tabpanel" id="about-panel-pro" aria-labelledby="about-tab-pro">
+          <div class="tab-panel" role="tabpanel" id="about-panel-pro" aria-labelledby="about-tab-pro">
+          <div class="about-pro">
             <div class="pro-text">
               <h3>{{ i18n.t('about_pro_t') }}</h3>
               <p>{{ i18n.t('about_pro') }}</p>
+              <!-- sobre este portfólio e a logo: abre logo abaixo a construção da logo -->
+              <div class="pro-brand">
+                <app-logo class="pb-logo" />
+                <div class="pb-body">
+                  <span class="mono me-k">{{ i18n.t('pb_k') }}</span>
+                  <p>{{ i18n.t('pb_text') }}</p>
+                  <button type="button" class="lp-toggle" [class.on]="lp()" aria-controls="lp-body" [attr.aria-expanded]="lp()" (click)="toggleLp()">
+                    <span class="mono lp-tg-c" aria-hidden="true"><span class="sl">$</span> git log logo.svg</span>
+                    <span class="lp-tg-l">{{ i18n.t(lp() ? 'lp_close' : 'lp_open') }}</span><i aria-hidden="true">↓</i>
+                  </button>
+                </div>
+              </div>
             </div>
             <div class="pro-facts">
               <div class="stats">
@@ -59,6 +68,8 @@ type Tab = 'pro' | 'me';
                 @for (l of data.languages; track $index) {<li>{{ i18n.tr(l) }}</li>}
               </ul>
             </div>
+          </div>
+          <app-logo-process [open]="lp()" />
           </div>
         } @else {
           <div class="tab-panel about-me" role="tabpanel" id="about-panel-me" aria-labelledby="about-tab-me">
@@ -85,8 +96,6 @@ type Tab = 'pro' | 'me';
             </div>
           </div>
         }
-
-        <app-logo-process [open]="lp()" />
       </div>
     </section>`,
 })
@@ -103,9 +112,14 @@ export class About {
     if (this.lp()) setTimeout(() => document.getElementById('lp-body')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 350);
   }
 
+  protected setTab(t: Tab): void {
+    this.tab.set(t);
+    this.lp.set(false);
+  }
+
   protected move(step: number): void {
     const i = (this.tabs.indexOf(this.tab()) + step + this.tabs.length) % this.tabs.length;
-    this.tab.set(this.tabs[i]);
+    this.setTab(this.tabs[i]);
     document.getElementById('about-tab-' + this.tabs[i])?.focus();
   }
 }
