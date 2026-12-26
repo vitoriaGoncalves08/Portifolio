@@ -932,26 +932,25 @@ body.has-cursor .ide-tree button{cursor:none}
 .pro-facts .stats{grid-template-columns:repeat(2,1fr)}
 
 /* ===== da ideia ao vetor: construção da logo contada como git log ===== */
-.logo-process{border-top:1px solid var(--line)}
-/* recolhida: título + botão "git log" que abre a seção para baixo */
-.logo-process{padding:84px 0}
-.lp-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px 40px;flex-wrap:wrap}
-.lp-head h2{margin-bottom:.35em}
-.lp-lead{margin:0;max-width:56ch;color:var(--mut)}
-.lp-toggle{display:inline-flex;align-items:center;gap:10px;padding:8px 10px 8px 18px;border:1px solid var(--line);border-radius:99px;background:var(--card);
-  color:var(--fg);font-size:.8rem;cursor:pointer;box-shadow:0 14px 30px -24px rgba(0,0,0,.5);transition:border-color .3s,transform .3s}
+/* painel dentro do Sobre, aberto pelo botão "Do papel ao vetor" */
+.logo-process{display:block}
+.lp-toggle{display:inline-flex;align-items:center;gap:10px;margin-left:auto;padding:6px 8px 6px 16px;border:1px solid var(--line);border-radius:99px;background:var(--card);
+  color:var(--fg);font:600 .86rem var(--sans);cursor:pointer;box-shadow:0 14px 30px -24px rgba(0,0,0,.5);transition:border-color .3s,transform .3s}
 .lp-toggle:hover,.lp-toggle:focus-visible{border-color:var(--ac-t);transform:translateY(-2px)}
-.lp-toggle .ps,.lp-toggle b{color:var(--ac-t)}
-.lp-tg-l{padding:6px 12px;border-radius:99px;background:var(--ac);color:var(--ac-fg);font-weight:600}
+.lp-tg-l{padding:6px 12px;border-radius:99px;background:var(--ac);color:var(--ac-fg);font-size:.72rem;font-weight:600}
 .lp-toggle i{font-style:normal;width:16px;text-align:center;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.open .lp-toggle i{transform:rotate(180deg)}
-.lp-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .75s cubic-bezier(.2,.7,.2,1)}
+.lp-toggle.on i{transform:rotate(180deg)}
+.lp-body{display:grid;grid-template-rows:0fr;scroll-margin-top:90px;transition:grid-template-rows .75s cubic-bezier(.2,.7,.2,1)}
 .open .lp-body{grid-template-rows:1fr}
 .lp-inner{min-height:0;overflow:hidden}
-.lp-inner>.lp{padding-top:48px;opacity:0;transform:translateY(-14px);transition:opacity .45s,transform .6s cubic-bezier(.2,.7,.2,1)}
-.open .lp-inner>.lp{opacity:1;transform:none;transition-delay:.15s}
-@media (max-width:860px){.logo-process{padding:64px 0}.lp-toggle{width:100%;justify-content:space-between}}
-@media (prefers-reduced-motion:reduce){.lp-body,.lp-inner>.lp,.lp-toggle i{transition:none}}
+.lp-panel{margin-top:56px;padding-top:44px;border-top:1px dashed var(--line);opacity:0;transform:translateY(-14px);transition:opacity .45s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.open .lp-panel{opacity:1;transform:none;transition-delay:.15s}
+.lp-head{margin-bottom:38px}
+.lp-head h3{margin:0 0 6px;font:700 clamp(1.6rem,3.4vw,2.4rem)/1.05 var(--disp);text-transform:uppercase}
+.lp-head .cmd{margin:0 0 12px}
+.lp-lead{margin:0;max-width:56ch;color:var(--mut)}
+@media (max-width:860px){.lp-toggle{width:100%;margin-left:0;justify-content:space-between}.lp-panel{margin-top:40px;padding-top:32px}}
+@media (prefers-reduced-motion:reduce){.lp-body,.lp-panel,.lp-toggle i{transition:none}}
 .lp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:start}
 
 /* commits */

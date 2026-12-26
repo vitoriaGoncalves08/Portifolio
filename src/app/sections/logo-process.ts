@@ -1,8 +1,8 @@
-import { Component, DestroyRef, inject, signal } from '@angular/core';
+import { Component, DestroyRef, effect, inject, input, signal, untracked } from '@angular/core';
 import { I18nService } from '../core/i18n.service';
 import { Localized } from '../models/portfolio.models';
 import { LOGO_GEO } from '../shared/logo-geometry';
-import { RevealDirective } from '../shared/reveal.directive';
+import { Cmd } from '../shared/cmd';
 
 interface Step { hash: string; v: string; tool: Localized; t: Localized; d: Localized; }
 
@@ -39,28 +39,22 @@ const STEPS: Step[] = [
  * "Do papel ao vetor": como a logo VGP foi construída, contada como `git log --follow logo.svg`.
  * À esquerda os commits (etapas); à direita uma prancheta que mostra a logo naquela etapa:
  * esboço a lápis → grade e linhas-guia → vetor com âncoras e alças → formas → cor e versões.
- * Começa recolhida: o botão "git log" abre a seção para baixo, sem precisar de item no menu.
+ * Fica dentro do Sobre, recolhida: o botão "Do papel ao vetor" do Sobre abre este painel para baixo.
  * Ao abrir, passa sozinho pelas etapas até a pessoa escolher uma (ou se ela prefere menos movimento).
  */
 @Component({
   selector: 'app-logo-process',
-  imports: [RevealDirective],
+  imports: [Cmd],
+  host: { class: 'logo-process', '[class.open]': 'open()' },
   template: `
-    <section id="logo" class="sec logo-process" [class.open]="open()">
-      <div class="wrap">
-        <div class="lp-head">
-          <div>
-            <h2 appReveal>{{ i18n.t('lp_title') }}</h2>
-            <p class="lp-lead" appReveal>{{ i18n.t('lp_lead') }}</p>
-          </div>
-          <button type="button" class="lp-toggle mono" aria-controls="lp-body" [attr.aria-expanded]="open()" (click)="toggle()">
-            <span class="ps" aria-hidden="true">$</span><span aria-hidden="true">git log --follow <b>logo.svg</b></span>
-            <span class="lp-tg-l">{{ i18n.t(open() ? 'lp_close' : 'lp_open') }}</span><i aria-hidden="true">↓</i>
-          </button>
-        </div>
-
-        <div class="lp-body" id="lp-body" [attr.inert]="open() ? null : ''">
+        <div class="lp-body" id="lp-body" role="region" [attr.aria-label]="i18n.t('lp_title')" [attr.inert]="open() ? null : ''">
         <div class="lp-inner">
+        <div class="lp-panel">
+          <div class="lp-head">
+            <h3>{{ i18n.t('lp_title') }}</h3>
+            <app-cmd c="git log --follow" a="logo.svg" />
+            <p class="lp-lead">{{ i18n.t('lp_lead') }}</p>
+          </div>
         <div class="lp">
           <ol class="lp-log" role="tablist" [attr.aria-label]="i18n.t('lp_title')" (mouseenter)="pause()">
             @for (s of steps; track s.hash; let i = $index) {
@@ -143,8 +137,7 @@ const STEPS: Step[] = [
         </div>
         </div>
         </div>
-      </div>
-    </section>`,
+        </div>`,
 })
 export class LogoProcess {
   protected readonly i18n = inject(I18nService);
@@ -153,25 +146,26 @@ export class LogoProcess {
   protected readonly anchors = [...LOGO_GEO.vg.anchors, ...LOGO_GEO.gp.anchors];
   protected readonly handles = [...LOGO_GEO.vg.handles, ...LOGO_GEO.gp.handles];
   protected readonly step = signal(0);
-  protected readonly open = signal(false);
+  /** aberto pelo botão do Sobre */
+  readonly open = input(false);
   private timer: ReturnType<typeof setInterval> | null = null;
 
   constructor() {
     inject(DestroyRef).onDestroy(() => this.pause());
-  }
-
-  /** abre/fecha a seção; ao abrir, recomeça do esboço e passa sozinho pelas etapas */
-  protected toggle(): void {
-    const open = !this.open();
-    this.open.set(open);
-    this.pause();
-    if (!open) return;
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      this.step.set(STEPS.length - 1);
-      return;
-    }
-    this.step.set(0);
-    this.timer = setInterval(() => this.step.update((s) => (s + 1) % STEPS.length), 3800);
+    // ao abrir, recomeça do esboço e passa sozinho pelas etapas; ao fechar, para
+    effect(() => {
+      const open = this.open();
+      untracked(() => {
+        this.pause();
+        if (!open) return;
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          this.step.set(STEPS.length - 1);
+          return;
+        }
+        this.step.set(0);
+        this.timer = setInterval(() => this.step.update((s) => (s + 1) % STEPS.length), 3800);
+      });
+    });
   }
 
   /** para a passagem automática (quando a pessoa interage) */

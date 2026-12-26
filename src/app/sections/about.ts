@@ -2,6 +2,7 @@ import { Component, inject, signal } from '@angular/core';
 import { I18nService } from '../core/i18n.service';
 import { DATA } from '../data/portfolio.data';
 import { CountUpDirective } from '../shared/count-up.directive';
+import { LogoProcess } from './logo-process';
 import { RevealDirective } from '../shared/reveal.directive';
 
 type Tab = 'pro' | 'me';
@@ -9,13 +10,14 @@ type Tab = 'pro' | 'me';
 /**
  * Sobre, em duas abas:
  * - Profissional: texto, números e idiomas.
+ * - Botão "Do papel ao vetor": abre, abaixo das abas, a construção da logo (app-logo-process).
  * - Pessoal: "Fora do código" como um mural no estilo Pinterest — um cartão por tema, com as fotos em colagem
  *   e, embaixo, o que o hobby traz para o código. Não abre nada ao clicar.
  * Fotos dos temas: DATA.hobbies[].photos (public/assets/personal).
  */
 @Component({
   selector: 'app-about',
-  imports: [CountUpDirective, RevealDirective],
+  imports: [CountUpDirective, RevealDirective, LogoProcess],
   template: `
     <section id="about" class="sec">
       <div class="wrap">
@@ -33,6 +35,11 @@ type Tab = 'pro' | 'me';
             }
           </div>
           <code class="git mono" aria-hidden="true">$ git checkout <b>{{ i18n.t(tab() === 'pro' ? 'about_cmd_pro' : 'about_cmd_me') }}</b><i class="caret"></i></code>
+          <!-- abre, logo abaixo do Sobre, a construção da logo -->
+          <button type="button" class="lp-toggle" [class.on]="lp()" aria-controls="lp-body" [attr.aria-expanded]="lp()" (click)="toggleLp()">
+            <span class="lp-tg-t">{{ i18n.t('lp_title') }}</span>
+            <span class="lp-tg-l mono">{{ i18n.t(lp() ? 'lp_close' : 'lp_open') }}</span><i aria-hidden="true">↓</i>
+          </button>
         </div>
 
         @if (tab() === 'pro') {
@@ -78,6 +85,8 @@ type Tab = 'pro' | 'me';
             </div>
           </div>
         }
+
+        <app-logo-process [open]="lp()" />
       </div>
     </section>`,
 })
@@ -86,6 +95,13 @@ export class About {
   protected readonly data = DATA;
   protected readonly tabs: Tab[] = ['pro', 'me'];
   protected readonly tab = signal<Tab>('pro');
+  /** painel "Do papel ao vetor" aberto */
+  protected readonly lp = signal(false);
+
+  protected toggleLp(): void {
+    this.lp.update((v) => !v);
+    if (this.lp()) setTimeout(() => document.getElementById('lp-body')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 350);
+  }
 
   protected move(step: number): void {
     const i = (this.tabs.indexOf(this.tab()) + step + this.tabs.length) % this.tabs.length;
