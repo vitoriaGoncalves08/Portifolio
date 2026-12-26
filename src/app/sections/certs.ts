@@ -3,6 +3,7 @@ import { Component, ElementRef, inject, signal, viewChild } from '@angular/core'
 import { I18nService } from '../core/i18n.service';
 import { DATA } from '../data/portfolio.data';
 import { Badge, Cert } from '../models/portfolio.models';
+import { Cmd } from '../shared/cmd';
 import { RevealDirective } from '../shared/reveal.directive';
 
 /**
@@ -14,11 +15,12 @@ import { RevealDirective } from '../shared/reveal.directive';
  */
 @Component({
   selector: 'app-certs',
-  imports: [NgTemplateOutlet, RevealDirective],
+  imports: [Cmd, NgTemplateOutlet, RevealDirective],
   template: `
     <section id="certs" class="sec alt">
       <div class="wrap">
         <h2 appReveal>{{ i18n.t('nav_certs') }}</h2>
+        <app-cmd c="ls" [a]="i18n.t('cmd_certs')" />
 
         <!-- badges e certificações lado a lado, separadas por uma linha (no celular, uma embaixo da outra) -->
         <div class="medal-groups">

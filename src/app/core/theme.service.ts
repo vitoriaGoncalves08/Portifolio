@@ -2,7 +2,7 @@ import { Injectable, effect, signal } from '@angular/core';
 import { storage } from './storage';
 
 export type Theme = 'light' | 'dark';
-export type Accent = 'neutral' | 'wine' | 'brown' | 'denim';
+export type Accent = 'neutral' | 'wine' | 'brown' | 'denim' | 'purple';
 
 /** Cores de destaque disponíveis. `swatch` é só a amostra do menu; as cores reais ficam em styles.css. */
 export const ACCENTS: { id: Accent; swatch: string }[] = [
@@ -10,6 +10,7 @@ export const ACCENTS: { id: Accent; swatch: string }[] = [
   { id: 'wine', swatch: '#6a1220' },
   { id: 'brown', swatch: '#5b3a22' },
   { id: 'denim', swatch: '#2f4a6b' },
+  { id: 'purple', swatch: '#7a55b3' },
 ];
 
 /**

@@ -1,17 +1,19 @@
 import { Component, computed, inject } from '@angular/core';
 import { I18nService } from '../core/i18n.service';
 import { DATA } from '../data/portfolio.data';
+import { Cmd } from '../shared/cmd';
 import { RevealDirective } from '../shared/reveal.directive';
 import { TechChip } from '../shared/tech-chip';
 
 /** Skills em linhas por grupo, com pílulas grandes e levemente espalhadas. */
 @Component({
   selector: 'app-skills',
-  imports: [RevealDirective, TechChip],
+  imports: [Cmd, RevealDirective, TechChip],
   template: `
     <section id="skills" class="sec alt">
       <div class="wrap">
         <h2 appReveal>{{ i18n.t('nav_skills') }}</h2>
+        <app-cmd c="cat" a="stack.json" />
         <div class="skills">
           @for (g of groups(); track $index; let gi = $index) {
             <div class="sk-row" appReveal="item" [revealIndex]="gi">

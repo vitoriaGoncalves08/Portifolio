@@ -3,6 +3,7 @@ import { CvService } from '../core/cv.service';
 import { I18nService } from '../core/i18n.service';
 import { DATA } from '../data/portfolio.data';
 import { BrazilMap } from '../shared/brazil-map';
+import { Cmd } from '../shared/cmd';
 import { RevealDirective } from '../shared/reveal.directive';
 
 const EMAIL = 'vigoncalvesp@gmail.com';
@@ -13,12 +14,13 @@ const EMAIL = 'vigoncalvesp@gmail.com';
  */
 @Component({
   selector: 'app-contact',
-  imports: [BrazilMap, RevealDirective],
+  imports: [BrazilMap, Cmd, RevealDirective],
   template: `
     <section id="contact" class="sec">
       <div class="wrap grid-2">
         <div appReveal>
           <h2>{{ i18n.t('nav_contact') }}</h2>
+          <app-cmd c="ping" a="vitoria.passos" />
           <p>{{ i18n.t('contact_lead') }}</p>
           <div class="apps">
             @for (c of data.contacts; track c.n; let i = $index) {

@@ -5,6 +5,7 @@ import { PointerFxService } from './core/pointer-fx.service';
 import { ScrollFxService } from './core/scroll-fx.service';
 import { ThemeService } from './core/theme.service';
 import { About } from './sections/about';
+import { LogoProcess } from './sections/logo-process';
 import { Certs } from './sections/certs';
 import { Chat } from './sections/chat';
 import { Contact } from './sections/contact';
@@ -15,13 +16,12 @@ import { Journey } from './sections/journey';
 import { Projects } from './sections/projects';
 import { Services } from './sections/services';
 import { Skills } from './sections/skills';
-import { Testimonials } from './sections/testimonials';
 import { ThemeSwitcher } from './sections/theme-switcher';
 
 /** Página única do portfólio: monta as seções e liga os efeitos globais. */
 @Component({
   selector: 'app-root',
-  imports: [Header, Hero, About, Skills, Projects, Journey, Services, Certs, Testimonials, Contact, Footer, Chat, ThemeSwitcher],
+  imports: [Header, Hero, About, LogoProcess, Skills, Projects, Journey, Services, Certs, Contact, Footer, Chat, ThemeSwitcher],
   templateUrl: './app.html',
 })
 export class App {

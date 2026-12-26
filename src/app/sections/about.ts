@@ -4,7 +4,15 @@ import { DATA } from '../data/portfolio.data';
 import { CountUpDirective } from '../shared/count-up.directive';
 import { RevealDirective } from '../shared/reveal.directive';
 
-/** Sobre: texto profissional, números, idiomas e uma estante em que cada livro é um hobby. */
+type Tab = 'pro' | 'me';
+
+/**
+ * Sobre, em duas abas:
+ * - Profissional: texto, números e idiomas.
+ * - Pessoal: "Fora do código" como um mural no estilo Pinterest — um cartão por tema, com as fotos em colagem
+ *   e, embaixo, o que o hobby traz para o código. Não abre nada ao clicar.
+ * Fotos dos temas: DATA.hobbies[].photos (public/assets/personal).
+ */
 @Component({
   selector: 'app-about',
   imports: [CountUpDirective, RevealDirective],
@@ -12,64 +20,76 @@ import { RevealDirective } from '../shared/reveal.directive';
     <section id="about" class="sec">
       <div class="wrap">
         <h2 appReveal>{{ i18n.t('nav_about') }}</h2>
-        <div class="grid-2" appReveal [revealIndex]="1">
-          <div>
-            <h3>{{ i18n.t('about_pro_t') }}</h3>
-            <p>{{ i18n.t('about_pro') }}</p>
-          </div>
-          <div>
-            <div class="stats">
-              @for (s of data.stats; track $index) {
-                <div class="stat"><b [appCountUp]="s.n"></b><span>{{ i18n.tr(s.l) }}</span></div>
-              }
-            </div>
-            <h3>{{ i18n.t('langs_t') }}</h3>
-            <ul class="plain">
-              @for (l of data.languages; track $index) {<li>{{ i18n.tr(l) }}</li>}
-            </ul>
-          </div>
-        </div>
 
-        <div class="hobby-wrap" appReveal [revealIndex]="2">
-          <div class="hobby-text">
-            <h3>{{ i18n.t('about_hobby_t') }}</h3>
-            <p>{{ i18n.t('about_hobby') }}</p>
-            <p class="hobby-note" aria-live="polite">
-              @if (sel() !== null) {
-                <b>{{ i18n.tr(data.hobbies[sel()!].t) }}</b>
-                <span class="gains-t mono">{{ i18n.t('hobby_gains') }}</span>
-                <span class="gains">@for (g of data.hobbies[sel()!].gains; track $index) {<span class="gain">{{ i18n.tr(g) }}</span>}</span>
-              } @else {
-                <span class="mono">{{ i18n.t('hobby_hint') }}</span>
-              }
-            </p>
-          </div>
-          <div class="shelf" (mouseleave)="sel.set(null)">
-            @for (h of data.hobbies; track $index; let i = $index) {
-              <button type="button" class="spine" [class.on]="sel() === i" [style.--h]="SPINES[i % SPINES.length].h"
-                      [style.--w]="SPINES[i % SPINES.length].w" [attr.data-tone]="i % SPINES.length"
-                      [attr.aria-pressed]="sel() === i" (mouseenter)="sel.set(i)" (focus)="sel.set(i)" (click)="sel.set(i)">
-                <span class="sp-n mono">0{{ i + 1 }}</span>
-                <span class="sp-t">{{ i18n.tr(h.t) }}</span>
+        <div class="about-switch" appReveal [revealIndex]="1">
+          <div class="pill-tabs" role="tablist" [attr.aria-label]="i18n.t('nav_about')">
+            <span class="pill-ind" [class.right]="tab() === 'me'" aria-hidden="true"></span>
+            @for (t of tabs; track t) {
+              <button type="button" role="tab" [id]="'about-tab-' + t" [attr.aria-controls]="'about-panel-' + t"
+                      [attr.aria-selected]="tab() === t" [attr.tabindex]="tab() === t ? 0 : -1"
+                      (click)="tab.set(t)" (keydown.arrowright)="move(1)" (keydown.arrowleft)="move(-1)">
+                {{ i18n.t(t === 'pro' ? 'about_tab_pro' : 'about_tab_me') }}
               </button>
             }
-            <span class="bookend" aria-hidden="true"></span>
           </div>
+          <code class="git mono" aria-hidden="true">$ git checkout <b>{{ i18n.t(tab() === 'pro' ? 'about_cmd_pro' : 'about_cmd_me') }}</b><i class="caret"></i></code>
         </div>
+
+        @if (tab() === 'pro') {
+          <div class="tab-panel about-pro" role="tabpanel" id="about-panel-pro" aria-labelledby="about-tab-pro">
+            <div class="pro-text">
+              <h3>{{ i18n.t('about_pro_t') }}</h3>
+              <p>{{ i18n.t('about_pro') }}</p>
+            </div>
+            <div class="pro-facts">
+              <div class="stats">
+                @for (s of data.stats; track $index) {
+                  <div class="stat"><b [appCountUp]="s.n"></b><span>{{ i18n.tr(s.l) }}</span></div>
+                }
+              </div>
+              <h3>{{ i18n.t('langs_t') }}</h3>
+              <ul class="plain">
+                @for (l of data.languages; track $index) {<li>{{ i18n.tr(l) }}</li>}
+              </ul>
+            </div>
+          </div>
+        } @else {
+          <div class="tab-panel about-me" role="tabpanel" id="about-panel-me" aria-labelledby="about-tab-me">
+            <div class="me-head">
+              <span class="mono me-k">{{ i18n.t('expo_k') }}</span>
+              <h3>{{ i18n.t('about_hobby_t') }}</h3>
+              <p>{{ i18n.t('expo_lead') }}</p>
+            </div>
+            <!-- mural: um cartão por tema, com todas as fotos em colagem e o que o hobby traz para o código -->
+            <div class="boards">
+              @for (h of data.hobbies; track $index; let i = $index) {
+                <article class="board" [attr.data-n]="h.photos?.length ?? 0" [style.--d]="i">
+                  <div class="cover">
+                    @for (p of h.photos ?? []; track p) {<img [src]="p" [alt]="i18n.tr(h.t)" loading="lazy" />}
+                  </div>
+                  <div class="b-meta">
+                    <strong>{{ i18n.tr(h.t) }}</strong>
+                    @if (h.tech) {<small class="mono">{{ i18n.tr(h.tech) }}</small>}
+                    <span class="mono b-take"><span class="sl">//</span> {{ i18n.t('expo_take') }}</span>
+                    <ul class="b-gains">@for (g of h.gains; track $index) {<li>{{ i18n.tr(g) }}</li>}</ul>
+                  </div>
+                </article>
+              }
+            </div>
+          </div>
+        }
       </div>
     </section>`,
 })
 export class About {
   protected readonly i18n = inject(I18nService);
   protected readonly data = DATA;
+  protected readonly tabs: Tab[] = ['pro', 'me'];
+  protected readonly tab = signal<Tab>('pro');
 
-  /** hobby em destaque na estante (null = nenhum) */
-  protected readonly sel = signal<number | null>(null);
-  /** altura e largura de cada lombada, para a estante não ficar uniforme */
-  protected readonly SPINES = [
-    { h: '178px', w: '54px' },
-    { h: '150px', w: '46px' },
-    { h: '192px', w: '60px' },
-    { h: '164px', w: '50px' },
-  ];
+  protected move(step: number): void {
+    const i = (this.tabs.indexOf(this.tab()) + step + this.tabs.length) % this.tabs.length;
+    this.tab.set(this.tabs[i]);
+    document.getElementById('about-tab-' + this.tabs[i])?.focus();
+  }
 }

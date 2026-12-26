@@ -4,7 +4,7 @@ import { Component, computed, input } from '@angular/core';
 @Component({
   selector: 'app-split-text',
   host: { style: 'display:contents', 'aria-hidden': 'true' },
-  template: `@for (c of chars(); track $index) {<span class="ch" [style.--i]="$index + offset()">{{ c === ' ' ? ' ' : c }}</span>}`,
+  template: `@for (c of chars(); track $index) {<span class="ch" [style.--i]="$index + offset()">{{ c === ' ' ? '\u00a0' : c }}</span>}`,
 })
 export class SplitText {
   readonly text = input.required<string>();

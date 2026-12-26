@@ -8,4 +8,5 @@ export const BRANDS: Record<string, { name: string; mark: string; bg: string; fg
   bb: { name: 'Banco do Brasil', mark: 'BB', bg: '#fcfc30', fg: '#465eff' },
   receita: { name: 'Receita Federal', mark: 'RF', bg: '#0c326f', fg: '#ffcd07' },
   bradesco: { name: 'Bradesco', mark: 'B', bg: '#cc092f', fg: '#ffffff' },
+  guarulhos: { name: 'Prefeitura de Guarulhos', mark: 'PMG', bg: '#0b4f9c', fg: '#ffffff' },
 };

@@ -13,8 +13,12 @@ export type Text = string | Localized;
 
 export interface Stat { n: string; l: Localized; }
 
-/** Hobby: vira um livro na estante do Sobre. `t` vai na lombada; `d` aparece ao passar o mouse ou tocar. */
-export interface Hobby { t: Localized; d: Localized; /** o que o hobby traz para o trabalho */ gains: Localized[]; }
+/**
+ * Hobby: uma "obra" da galeria na aba Pessoal do Sobre.
+ * `tech` vai na placa como técnica; `photos` são as fotos (a primeira é a capa do quadro);
+ * `gains` = o que o hobby traz para o trabalho.
+ */
+export interface Hobby { t: Localized; d: Localized; gains: Localized[]; tech?: Localized; photos?: string[]; }
 
 export interface SkillGroup { t: Text; items: string[]; }
 
@@ -26,8 +30,10 @@ export interface Project {
   emoji: string;
   /** cores da vitrine: [principal, fundo escuro, brilho] — combine com a imagem do projeto */
   tone?: [string, string, string];
-  /** 'wip' = em construção (mostra um selo e listras na vitrine) */
+  /** 'wip' = em construção: card mais apagado, selo "Em construção" e sem modal */
   status?: 'wip';
+  /** ilustração animada mostrada na vitrine quando o projeto não tem imagem */
+  art?: ProjectArt;
   /** caminho da imagem/screenshot (opcional), ex.: assets/projects/saga.png */
   img?: string;
   /** imagens extras mostradas no carrossel do modal (a primeira do carrossel é sempre `img`) */
@@ -41,6 +47,9 @@ export interface Project {
   code?: string;
   demo?: string;
 }
+
+/** Ilustrações animadas da vitrine (projetos sem imagem ou "em breve"). */
+export type ProjectArt = 'flow' | 'route' | 'chart' | 'blocks' | 'saga' | 'mfe' | 'patterns';
 
 export interface TimelineItem {
   when: Text;
@@ -59,7 +68,14 @@ export interface TimelineItem {
   featured?: boolean;
 }
 
-export interface Service { t: Localized; d: Localized; }
+/**
+ * Serviço em "O que eu ofereço". `m` = número em destaque (use só números reais),
+ * `res` = resultados (lista com ↗), `stack` = tecnologias (viram chips com ícone).
+ */
+export interface Service {
+  /** nome do arquivo no explorador, ex.: back-end.md */ file?: string; t: Localized; d: Localized; m?: { n: string; l: Localized };
+  res?: Localized[]; stack?: string[];
+}
 
 export interface Badge { t: string; ab: string; org: string; date: string; img?: string; url?: string; }
 

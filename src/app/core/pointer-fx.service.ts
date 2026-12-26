@@ -23,7 +23,8 @@ export class PointerFxService {
         cur.style.transform = `translate(${e.clientX}px,${e.clientY}px)`;
         cur.classList.add('on');
       }
-      const card = (e.target as Element).closest<HTMLElement>('.card');
+      // cards de projeto não inclinam (só a imagem da vitrine se mexe)
+      const card = (e.target as Element).closest<HTMLElement>('.card:not(.proj-card)');
       if (card) {
         const r = card.getBoundingClientRect();
         card.style.setProperty('--ry', ((e.clientX - r.left) / r.width - 0.5) * 8 + 'deg');

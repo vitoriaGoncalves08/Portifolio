@@ -3,6 +3,7 @@ import { I18nService } from '../core/i18n.service';
 import { ScrollFxService } from '../core/scroll-fx.service';
 import { DATA } from '../data/portfolio.data';
 import { BRANDS } from '../shared/brands';
+import { Cmd } from '../shared/cmd';
 import { RevealDirective } from '../shared/reveal.directive';
 
 type Tab = 'all' | 'work' | 'edu';
@@ -22,11 +23,12 @@ const startOf = (w: string) => +(w.match(/\d{4}/)?.[0] ?? 0);
  */
 @Component({
   selector: 'app-journey',
-  imports: [RevealDirective],
+  imports: [Cmd, RevealDirective],
   template: `
     <section id="journey" class="sec alt">
       <div class="wrap">
         <h2 appReveal>{{ i18n.t('nav_journey') }}</h2>
+        <app-cmd c="git log" a="--oneline --graph" />
         <div class="tabs" appReveal>
           @for (k of tabs; track k) {
             <button type="button" [class.on]="tab() === k" (click)="tab.set(k)">{{ i18n.t('tl_' + k) }}</button>
@@ -98,7 +100,7 @@ export class Journey {
             org: i.org,
             d: this.i18n.tr(i.d),
             hl: i.hl ? this.i18n.tr(i.hl) : '',
-            points: (i.points ?? []).slice(0, 4).map((p) => this.i18n.tr(p)),
+            points: (i.points ?? []).slice(0, 5).map((p) => this.i18n.tr(p)),
             logos: (i.logos ?? []).map((id) => BRANDS[id]).filter(Boolean),
             logosTitle: i.logosTitle ? this.i18n.tr(i.logosTitle) : this.i18n.t('tl_worked'),
             featured: !!i.featured,

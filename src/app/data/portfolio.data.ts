@@ -13,17 +13,22 @@ export const DATA: PortfolioData = {
       search_ph: 'Buscar por nome, descrição ou tag…', f_cat: 'Categoria', f_tech: 'Tecnologia', clear: 'Limpar filtros',
       no_results: 'Nenhum projeto encontrado. Tente outro termo.', found: 'projetos',
       statement: 'Transformo ideias complexas em sistemas simples, rápidos e prontos para crescer.',
+      lp_title: 'Do papel ao vetor', lp_open: 'ver o processo', lp_close: 'fechar', lp_lead: 'A logo VGP foi desenhada do zero, linha por linha. Este é o histórico dela.', lp_anchors: 'pontos de âncora', lp_colors: 'cores', lp_vector: 'vetorial',
+      cmd_projects: './projetos', cmd_certs: './certificados', svc_dir: 'servicos', svc_deliver: 'o que eu entrego',
+      about_tab_pro: 'Profissional', about_tab_me: 'Pessoal', about_cmd_pro: 'trabalho', about_cmd_me: 'vida-pessoal',
+      expo_k: '// fora do expediente', expo_lead: 'O que faço quando fecho o editor, separado por temas, e o que cada um traz para o meu código.',
+      expo_take: 'O que levo para o código', expo_tech: 'técnica', expo_photos: 'fotos', expo_close: 'Fechar',
       skip: 'Ir para o conteúdo', nav_about: 'Sobre', nav_skills: 'Skills', nav_projects: 'Projetos',
       nav_journey: 'Trajetória', nav_services: 'Serviços', nav_certs: 'Certificações', nav_testi: 'Depoimentos',
       nav_contact: 'Contato',
       theme_t: 'Tema', theme_light: 'Claro', theme_dark: 'Escuro', accent_t: 'Cor dos detalhes',
-      accent_neutral: 'Grafite', accent_wine: 'Bordô', accent_brown: 'Marrom', accent_denim: 'Azul jeans',
+      accent_neutral: 'Grafite', accent_wine: 'Bordô', accent_brown: 'Marrom', accent_denim: 'Azul jeans', accent_purple: 'Roxo',
       role: 'Java · Spring Boot · Angular · React · Microsserviços',
       tagline: 'Construo microsserviços em Java e Spring Boot e interfaces em React, com arquitetura limpa e foco em qualidade.',
       cta_projects: 'Ver projetos', cta_cv: 'Baixar CV',
       about_pro_t: 'Profissional', about_hobby_t: 'Fora do código',
-      about_pro: 'Sou desenvolvedora fullstack em São Paulo. Hoje sou Consultora de Soluções na Capgemini, atuando com Angular e Java para um cliente do setor financeiro e de seguros, criando microsserviços do zero e integrações com sistemas externos. Antes, na Muralis Tecnologia, fui de estagiária a desenvolvedora fullstack, com microsserviços em Java e Spring Boot, integrações bancárias em produção e interfaces em React. Também atuo como freelancer, criando landing pages, protótipos no Figma e identidades visuais.',
-      about_hobby: 'O que me recarrega quando fecho o editor.', hobby_hint: 'Passe o mouse (ou toque) nos livros para ver o que cada hobby traz para o meu trabalho.', hobby_gains: 'O que isso traz para o meu trabalho:',
+      about_pro: 'Sou desenvolvedora fullstack em São Paulo e construo software para ambientes onde errar custa caro. Hoje, como Consultora de Soluções na Capgemini, crio microsserviços em Java do zero e interfaces em Angular para um cliente do setor financeiro e de seguros. Na Muralis Tecnologia, cresci de estagiária a desenvolvedora fullstack e entreguei integrações em produção com bancos (Itaú e Banco do Brasil) e órgãos públicos (Receita Federal e Prefeitura de Guarulhos), da especificação à sustentação. Também atendo clientes como freelancer, com landing pages, protótipos no Figma e identidades visuais.',
+      about_hobby: 'O que me recarrega quando fecho o editor.', hobby_hint: 'Passe o mouse (ou toque) nos cards para ver o que cada hobby traz para o meu trabalho.', hobby_gains: 'O que isso traz para o meu trabalho:',
       proj_wip: 'Em construção', certs_certifications: 'Certificações', tl_more: 'Saiba mais', tl_less: 'Ver menos', tl_featured: 'Experiência principal', tl_worked: 'Integrações em produção', skill_level: 'nível',
       langs_t: 'Idiomas',
       tl_work: 'Experiência', tl_edu: 'Educação', tl_all: 'Tudo', more: 'Ver detalhes →', all: 'Todos',
@@ -82,17 +87,22 @@ export const DATA: PortfolioData = {
       search_ph: 'Search by name, description or tag…', f_cat: 'Category', f_tech: 'Technology', clear: 'Clear filters',
       no_results: 'No projects found. Try another term.', found: 'projects',
       statement: 'I turn complex ideas into simple, fast systems that are ready to grow.',
+      lp_title: 'From paper to vector', lp_open: 'see the process', lp_close: 'close', lp_lead: 'The VGP logo was drawn from scratch, line by line. This is its history.', lp_anchors: 'anchor points', lp_colors: 'colors', lp_vector: 'vector',
+      cmd_projects: './projects', cmd_certs: './certificates', svc_dir: 'services', svc_deliver: 'what I deliver',
+      about_tab_pro: 'Professional', about_tab_me: 'Personal', about_cmd_pro: 'work', about_cmd_me: 'personal-life',
+      expo_k: '// off the clock', expo_lead: 'What I do when I close the editor, grouped by theme, and what each one brings to my code.',
+      expo_take: 'What I bring to code', expo_tech: 'technique', expo_photos: 'photos', expo_close: 'Close',
       skip: 'Skip to content', nav_about: 'About', nav_skills: 'Skills', nav_projects: 'Projects',
       nav_journey: 'Journey', nav_services: 'Services', nav_certs: 'Certifications', nav_testi: 'Testimonials',
       nav_contact: 'Contact',
       theme_t: 'Theme', theme_light: 'Light', theme_dark: 'Dark', accent_t: 'Accent color',
-      accent_neutral: 'Graphite', accent_wine: 'Burgundy', accent_brown: 'Brown', accent_denim: 'Denim blue',
+      accent_neutral: 'Graphite', accent_wine: 'Burgundy', accent_brown: 'Brown', accent_denim: 'Denim blue', accent_purple: 'Purple',
       role: 'Java · Spring Boot · Angular · React · Microservices',
       tagline: 'I build Java and Spring Boot microservices and React interfaces, with clean architecture and a focus on quality.',
       cta_projects: 'View projects', cta_cv: 'Download CV',
       about_pro_t: 'Professional', about_hobby_t: 'Beyond code',
-      about_pro: "I'm a full stack developer based in São Paulo. Today I'm a Solutions Consultant at Capgemini, working with Angular and Java for a client in the financial and insurance sector, building microservices from scratch and integrations with external systems. Before that, at Muralis Tecnologia, I grew from intern to full stack developer, working on Java and Spring Boot microservices, production banking integrations and React interfaces. I also freelance, creating landing pages, Figma prototypes and visual identities.",
-      about_hobby: 'What recharges me when I close the editor.', hobby_hint: 'Hover (or tap) the books to see what each hobby brings to my work.', hobby_gains: 'What it brings to my work:',
+      about_pro: 'I’m a full stack developer based in São Paulo, building software for environments where mistakes are expensive. Today, as a Solutions Consultant at Capgemini, I build Java microservices from scratch and Angular interfaces for a client in the financial and insurance sector. At Muralis Tecnologia I grew from intern to full stack developer and shipped production integrations with banks (Itaú and Banco do Brasil) and public agencies (Receita Federal and the City of Guarulhos), from specification to ongoing support. I also take on freelance clients, with landing pages, Figma prototypes and visual identities.',
+      about_hobby: 'What recharges me when I close the editor.', hobby_hint: 'Hover (or tap) the cards to see what each hobby brings to my work.', hobby_gains: 'What it brings to my work:',
       proj_wip: 'Under construction', certs_certifications: 'Certifications', tl_more: 'Learn more', tl_less: 'Show less', tl_featured: 'Main experience', tl_worked: 'Production integrations', skill_level: 'level',
       langs_t: 'Languages',
       tl_work: 'Experience', tl_edu: 'Education', tl_all: 'All', more: 'See details →', all: 'All',
@@ -151,17 +161,22 @@ export const DATA: PortfolioData = {
       search_ph: 'Buscar por nombre, descripción o etiqueta…', f_cat: 'Categoría', f_tech: 'Tecnología', clear: 'Limpiar filtros',
       no_results: 'No se encontraron proyectos. Prueba con otro término.', found: 'proyectos',
       statement: 'Convierto ideas complejas en sistemas simples, rápidos y listos para crecer.',
+      lp_title: 'Del papel al vector', lp_open: 'ver el proceso', lp_close: 'cerrar', lp_lead: 'El logo VGP fue dibujado desde cero, línea por línea. Este es su historial.', lp_anchors: 'puntos de anclaje', lp_colors: 'colores', lp_vector: 'vectorial',
+      cmd_projects: './proyectos', cmd_certs: './certificados', svc_dir: 'servicios', svc_deliver: 'lo que entrego',
+      about_tab_pro: 'Profesional', about_tab_me: 'Personal', about_cmd_pro: 'trabajo', about_cmd_me: 'vida-personal',
+      expo_k: '// fuera del horario', expo_lead: 'Lo que hago cuando cierro el editor, separado por temas, y lo que cada uno aporta a mi código.',
+      expo_take: 'Lo que llevo al código', expo_tech: 'técnica', expo_photos: 'fotos', expo_close: 'Cerrar',
       skip: 'Ir al contenido', nav_about: 'Sobre mí', nav_skills: 'Skills', nav_projects: 'Proyectos',
       nav_journey: 'Trayectoria', nav_services: 'Servicios', nav_certs: 'Certificaciones', nav_testi: 'Testimonios',
       nav_contact: 'Contacto',
       theme_t: 'Tema', theme_light: 'Claro', theme_dark: 'Oscuro', accent_t: 'Color de detalles',
-      accent_neutral: 'Grafito', accent_wine: 'Burdeos', accent_brown: 'Marrón', accent_denim: 'Azul vaquero',
+      accent_neutral: 'Grafito', accent_wine: 'Burdeos', accent_brown: 'Marrón', accent_denim: 'Azul vaquero', accent_purple: 'Morado',
       role: 'Java · Spring Boot · Angular · React · Microservicios',
       tagline: 'Construyo microservicios en Java y Spring Boot e interfaces en React, con arquitectura limpia y foco en la calidad.',
       cta_projects: 'Ver proyectos', cta_cv: 'Descargar CV',
       about_pro_t: 'Profesional', about_hobby_t: 'Fuera del código',
-      about_pro: 'Soy desarrolladora fullstack en São Paulo. Hoy soy Consultora de Soluciones en Capgemini, trabajando con Angular y Java para un cliente del sector financiero y de seguros, creando microservicios desde cero e integraciones con sistemas externos. Antes, en Muralis Tecnologia, pasé de pasante a desarrolladora fullstack, con microservicios en Java y Spring Boot, integraciones bancarias en producción e interfaces en React. También trabajo como freelancer, creando landing pages, prototipos en Figma e identidades visuales.',
-      about_hobby: 'Lo que me recarga cuando cierro el editor.', hobby_hint: 'Pasa el mouse (o toca) los libros para ver lo que cada hobby aporta a mi trabajo.', hobby_gains: 'Lo que aporta a mi trabajo:',
+      about_pro: 'Soy desarrolladora fullstack en São Paulo y construyo software para entornos donde equivocarse sale caro. Hoy, como Consultora de Soluciones en Capgemini, creo microservicios en Java desde cero e interfaces en Angular para un cliente del sector financiero y de seguros. En Muralis Tecnologia pasé de pasante a desarrolladora fullstack y entregué integraciones en producción con bancos (Itaú y Banco do Brasil) y organismos públicos (Receita Federal y la Alcaldía de Guarulhos), desde la especificación hasta el soporte. También atiendo clientes como freelancer, con landing pages, prototipos en Figma e identidades visuales.',
+      about_hobby: 'Lo que me recarga cuando cierro el editor.', hobby_hint: 'Pasa el mouse (o toca) las tarjetas para ver lo que cada hobby aporta a mi trabajo.', hobby_gains: 'Lo que aporta a mi trabajo:',
       proj_wip: 'En construcción', certs_certifications: 'Certificaciones', tl_more: 'Saber más', tl_less: 'Ver menos', tl_featured: 'Experiencia principal', tl_worked: 'Integraciones en producción', skill_level: 'nivel',
       langs_t: 'Idiomas',
       tl_work: 'Experiencia', tl_edu: 'Educación', tl_all: 'Todo', more: 'Ver detalles →', all: 'Todos',
@@ -220,9 +235,8 @@ export const DATA: PortfolioData = {
   cv: { pt: 'assets/cv-pt.pdf', en: 'assets/cv-en.pdf', es: 'assets/cv-es.pdf' },
 
   stats: [
-    { n: '4+', l: { pt: 'anos de experiência', en: 'years of experience', es: 'años de experiencia' } },
-    { n: '2', l: { pt: 'bolsas de intercâmbio (EUA)', en: 'exchange scholarships (USA)', es: 'becas de intercambio (EE. UU.)' } },
-    { n: '8', l: { pt: 'cursos e certificações', en: 'courses and certifications', es: 'cursos y certificaciones' } }
+    { n: '4+', l: { pt: 'anos entregando software em produção', en: 'years shipping software to production', es: 'años entregando software en producción' } },
+    { n: '8+', l: { pt: 'cursos e certificações', en: 'courses and certifications', es: 'cursos y certificaciones' } }
   ],
   languages: [
     { pt: 'Português — nativo', en: 'Portuguese — native', es: 'Portugués — nativo' },
@@ -232,42 +246,82 @@ export const DATA: PortfolioData = {
 
   /* Hobbies: cada um vira um livro na estante do Sobre.
      t = título na lombada · d = frase mostrada ao passar o mouse ou tocar */
+  /* "Fora do código": cada hobby vira um quadro da galeria na aba Pessoal (fotos em public/assets/personal) */
   hobbies: [
     {
-      t: { pt: 'Academia', en: 'Gym', es: 'Gimnasio' },
-      d: { pt: 'Treinar me ensina disciplina e constância, inclusive nas semanas difíceis.', en: 'Training teaches me discipline and consistency, even in tough weeks.', es: 'Entrenar me enseña disciplina y constancia, incluso en las semanas difíciles.' },
+      t: { pt: 'Exposições', en: 'Exhibitions', es: 'Exposiciones' },
+      tech: { pt: 'museus e mostras imersivas', en: 'museums and immersive shows', es: 'museos y muestras inmersivas' },
+      d: { pt: 'Museus e exposições, como a do Van Gogh, são onde recarrego a criatividade e o repertório visual.', en: 'Museums and exhibitions, like the Van Gogh one, are where I recharge my creativity and visual references.', es: 'Los museos y las exposiciones, como la de Van Gogh, son donde recargo la creatividad y el repertorio visual.' },
       gains: [
-        { pt: 'Disciplina', en: 'Discipline', es: 'Disciplina' },
-        { pt: 'Constância', en: 'Consistency', es: 'Constancia' },
-        { pt: 'Foco em metas', en: 'Goal focus', es: 'Enfoque en metas' }
-      ]
-    },
-    {
-      t: { pt: 'Jogos', en: 'Games', es: 'Videojuegos' },
-      d: { pt: 'Jogar exercita estratégia, resolução de problemas e trabalho em equipe.', en: 'Gaming trains strategy, problem solving and teamwork.', es: 'Jugar ejercita estrategia, resolución de problemas y trabajo en equipo.' },
-      gains: [
-        { pt: 'Resolução de problemas', en: 'Problem solving', es: 'Resolución de problemas' },
-        { pt: 'Pensamento estratégico', en: 'Strategic thinking', es: 'Pensamiento estratégico' },
-        { pt: 'Trabalho em equipe', en: 'Teamwork', es: 'Trabajo en equipo' }
-      ]
+        { pt: 'Repertório visual', en: 'Visual references', es: 'Repertorio visual' },
+        { pt: 'Criatividade', en: 'Creativity', es: 'Creatividad' }
+      ],
+      photos: ['assets/personal/exposicao-van-gogh.webp']
     },
     {
       t: { pt: 'Cerâmica', en: 'Ceramics', es: 'Cerámica' },
-      d: { pt: 'Modelar no torno ensina paciência, atenção aos detalhes e a refazer até ficar bom.', en: 'Throwing on the wheel teaches patience, attention to detail and redoing until it is right.', es: 'Modelar en el torno enseña paciencia, atención al detalle y a rehacer hasta que quede bien.' },
+      tech: { pt: 'argila, tinta acrílica e verniz', en: 'clay, acrylic paint and varnish', es: 'arcilla, pintura acrílica y barniz' },
+      d: { pt: 'Modelar peças à mão (pratos, porta-joias, paletas) ensina paciência, atenção aos detalhes e a refazer até ficar bom.', en: 'Hand-building pieces (plates, jewelry dishes, palettes) teaches me patience, attention to detail and to redo it until it is right.', es: 'Modelar piezas a mano (platos, joyeros, paletas) enseña paciencia, atención a los detalles y a rehacer hasta que quede bien.' },
       gains: [
         { pt: 'Paciência', en: 'Patience', es: 'Paciencia' },
-        { pt: 'Atenção aos detalhes', en: 'Attention to detail', es: 'Atención al detalle' },
-        { pt: 'Melhorar a cada versão', en: 'Improving with each iteration', es: 'Mejorar en cada versión' }
-      ]
+        { pt: 'Atenção aos detalhes', en: 'Attention to detail', es: 'Atención a los detalles' },
+        { pt: 'Melhorar a cada versão', en: 'Improving with every version', es: 'Mejorar con cada versión' }
+      ],
+      photos: ['assets/personal/ceramica-pratos.webp', 'assets/personal/ceramica-porta-joias.webp', 'assets/personal/ceramica-paleta-controle.webp', 'assets/personal/ceramica-tentaculo.webp']
     },
     {
       t: { pt: 'Livros', en: 'Books', es: 'Libros' },
-      d: { pt: 'Ler mantém o aprendizado contínuo e melhora a forma como me comunico.', en: 'Reading keeps me learning and improves the way I communicate.', es: 'Leer mantiene el aprendizaje continuo y mejora mi forma de comunicarme.' },
+      tech: { pt: 'Clarice, Kafka, Hawking e Susan Cain', en: 'Clarice, Kafka, Hawking and Susan Cain', es: 'Clarice, Kafka, Hawking y Susan Cain' },
+      d: { pt: 'Ler mantém o aprendizado contínuo e melhora a forma como me comunico.', en: 'Reading keeps me learning and improves the way I communicate.', es: 'Leer mantiene el aprendizaje continuo y mejora la forma en que me comunico.' },
       gains: [
         { pt: 'Aprendizado contínuo', en: 'Continuous learning', es: 'Aprendizaje continuo' },
         { pt: 'Comunicação', en: 'Communication', es: 'Comunicación' },
         { pt: 'Criatividade', en: 'Creativity', es: 'Creatividad' }
-      ]
+      ],
+      photos: ['assets/personal/livro-hawking.webp', 'assets/personal/livro-hora-da-estrela.webp', 'assets/personal/livro-metamorfose.webp', 'assets/personal/livro-o-poder-dos-quietos.webp']
+    },
+    {
+      t: { pt: 'Movimento', en: 'Movement', es: 'Movimiento' },
+      tech: { pt: 'academia, corrida e pilates', en: 'gym, running and pilates', es: 'gimnasio, carrera y pilates' },
+      d: { pt: 'Academia, corrida e pilates me ensinam disciplina e constância, até nas semanas difíceis. Na estante, uma medalha do Ayrton Senna Racing Day, em Interlagos.', en: 'Gym, running and pilates teach me discipline and consistency, even in tough weeks. On the shelf, a medal from the Ayrton Senna Racing Day, at Interlagos.', es: 'Gimnasio, carrera y pilates me enseñan disciplina y constancia, incluso en las semanas difíciles. En el estante, una medalla del Ayrton Senna Racing Day, en Interlagos.' },
+      gains: [
+        { pt: 'Disciplina', en: 'Discipline', es: 'Disciplina' },
+        { pt: 'Constância', en: 'Consistency', es: 'Constancia' },
+        { pt: 'Foco em metas', en: 'Goal focus', es: 'Enfoque en metas' }
+      ],
+      photos: ['assets/personal/corrida.webp', 'assets/personal/medalha-senna-racing-day.webp', 'assets/personal/academia.webp', 'assets/personal/pilates.webp']
+    },
+    {
+      t: { pt: 'Desenho e ilustração', en: 'Drawing & illustration', es: 'Dibujo e ilustración' },
+      tech: { pt: 'lápis de cor, grafite e caneta digital', en: 'colored pencils, graphite and digital pen', es: 'lápices de colores, grafito y lápiz digital' },
+      d: { pt: 'Do papel ao tablet: retratos, estudos e ilustrações que treinam o olhar para proporção, luz e composição.', en: 'From paper to tablet: portraits, studies and illustrations that train my eye for proportion, light and composition.', es: 'Del papel a la tableta: retratos, estudios e ilustraciones que entrenan la mirada para la proporción, la luz y la composición.' },
+      gains: [
+        { pt: 'Olhar de design', en: 'Design eye', es: 'Ojo de diseño' },
+        { pt: 'Precisão', en: 'Precision', es: 'Precisión' },
+        { pt: 'Criatividade', en: 'Creativity', es: 'Creatividad' }
+      ],
+      photos: ['assets/personal/desenhos.webp', 'assets/personal/ilustracao-gato.webp']
+    },
+    {
+      t: { pt: 'Jogos', en: 'Games', es: 'Videojuegos' },
+      tech: { pt: 'PS5 e PC', en: 'PS5 and PC', es: 'PS5 y PC' },
+      d: { pt: 'Jogar exercita estratégia, resolução de problemas e trabalho em equipe.', en: 'Gaming exercises strategy, problem solving and teamwork.', es: 'Jugar ejercita la estrategia, la resolución de problemas y el trabajo en equipo.' },
+      gains: [
+        { pt: 'Resolução de problemas', en: 'Problem solving', es: 'Resolución de problemas' },
+        { pt: 'Pensamento estratégico', en: 'Strategic thinking', es: 'Pensamiento estratégico' },
+        { pt: 'Trabalho em equipe', en: 'Teamwork', es: 'Trabajo en equipo' }
+      ],
+      photos: ['assets/personal/jogo-the-last-of-us.webp', 'assets/personal/jogo-pc.webp']
+    },
+    {
+      t: { pt: 'Coleção', en: 'Collection', es: 'Colección' },
+      tech: { pt: 'Harry Potter e Stranger Things', en: 'Harry Potter and Stranger Things', es: 'Harry Potter y Stranger Things' },
+      d: { pt: 'Personagens de Harry Potter e Stranger Things morando numa estante em colmeia.', en: 'Harry Potter and Stranger Things characters living on a honeycomb shelf.', es: 'Personajes de Harry Potter y Stranger Things viviendo en un estante de panal.' },
+      gains: [
+        { pt: 'Organização', en: 'Organization', es: 'Organización' },
+        { pt: 'Curiosidade', en: 'Curiosity', es: 'Curiosidad' }
+      ],
+      photos: ['assets/personal/colecao-funkos.webp']
     }
   ],
 
@@ -479,7 +533,7 @@ export const DATA: PortfolioData = {
       code: '', demo: ''
     },
     {
-      id: 'saga', title: 'Microservice SAGA Orquestrado', tags: ['Java', 'Spring Boot', 'Kafka', 'Docker'],
+      id: 'saga', title: 'Microservice SAGA Orquestrado', art: 'saga', tags: ['Java', 'Spring Boot', 'Kafka', 'Docker'],
       cat: 'Back-end', emoji: '🧩',
       desc: { pt: 'Sistema de microsserviços com padrão SAGA orquestrado.', en: 'Microservices system using the orchestrated SAGA pattern.', es: 'Sistema de microservicios con el patrón SAGA orquestado.' },
       problem: { pt: 'Garantir consistência entre serviços sem transação distribuída.', en: 'Ensure consistency across services without distributed transactions.', es: 'Garantizar la consistencia entre servicios sin transacciones distribuidas.' },
@@ -490,7 +544,7 @@ export const DATA: PortfolioData = {
       code: 'https://github.com/vitoriaGoncalves08/microservice-saga-orquestrado', demo: ''
     },
     {
-      id: 'passeios', title: 'Passeios App', status: 'wip', tags: ['Angular', 'TypeScript'],
+      id: 'passeios', title: 'Passeios App', status: 'wip', art: 'route', tags: ['Angular', 'TypeScript'],
       cat: 'Front-end', emoji: '🗺️',
       desc: { pt: 'Aplicação Angular para gestão de passeios.', en: 'Angular app for managing tours.', es: 'Aplicación Angular para la gestión de paseos.' },
       problem: { pt: 'Descreva o problema.', en: 'Describe the problem.', es: 'Describe el problema.' },
@@ -501,7 +555,7 @@ export const DATA: PortfolioData = {
       code: 'https://github.com/vitoriaGoncalves08/Passeios-App', demo: ''
     },
     {
-      id: 'mfe', title: 'Micro-frontends Vendas', tags: ['Angular', 'Module Federation', 'Micro-frontends'],
+      id: 'mfe', title: 'Micro-frontends Vendas', art: 'mfe', tags: ['Angular', 'Module Federation', 'Micro-frontends'],
       cat: 'Front-end', emoji: '🧱',
       desc: { pt: 'Front-end modular com micro-frontends.', en: 'Modular front-end using micro-frontends.', es: 'Front-end modular con micro-frontends.' },
       problem: { pt: 'Descreva o problema.', en: 'Describe the problem.', es: 'Describe el problema.' },
@@ -512,7 +566,7 @@ export const DATA: PortfolioData = {
       code: 'https://github.com/vitoriaGoncalves08/micro-frontends-vendas', demo: ''
     },
     {
-      id: 'patterns', title: 'Java Patterns', tags: ['Java', 'Design Patterns', 'Maven'],
+      id: 'patterns', title: 'Java Patterns', art: 'patterns', tags: ['Java', 'Design Patterns', 'Maven'],
       cat: 'Estudo', emoji: '📐',
       desc: {
         pt: 'Os 23 padrões de projeto do GoF implementados em Java puro, cada um com um exemplo concreto do problema antes e depois do padrão.',
@@ -545,79 +599,165 @@ export const DATA: PortfolioData = {
         es: 'Un repositorio de consulta con los 23 patrones documentados en un catálogo, que uso como referencia en el día a día.'
       },
       code: 'https://github.com/vitoriaGoncalves08/Java-Patterns', demo: ''
+    },
+    /* ===== Em construção: ideias em andamento (textos de exemplo — troque pelos seus) =====
+       status 'wip' deixa o card mais apagado, com o selo "Em construção", e ele não abre o modal. */
+    {
+      id: 'conciliacao', title: 'Conciliação bancária em tempo real', status: 'wip', art: 'flow', tags: ['Java', 'Spring Boot', 'Kafka', 'PostgreSQL'],
+      cat: 'Back-end', emoji: '🔁', tone: ['#5b2a86', '#1a0f2b', '#c3a5ef'],
+      desc: { pt: 'Eventos de pagamento chegando por Kafka e conciliados com o extrato do banco, com alerta de divergência.', en: 'Payment events arriving through Kafka and reconciled with the bank statement, with mismatch alerts.', es: 'Eventos de pago que llegan por Kafka y se concilian con el extracto del banco, con alerta de divergencia.' },
+      problem: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, solution: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, arch: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, challenges: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, result: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }
+    },
+    {
+      id: 'design-system-angular', title: 'Design system em Angular', status: 'wip', art: 'blocks', tags: ['Angular', 'TypeScript', 'Figma'],
+      cat: 'Front-end', emoji: '🧩', tone: ['#2f4a6b', '#0f1a2a', '#93b3d8'],
+      desc: { pt: 'Tokens, componentes acessíveis e documentação, do Figma ao código, compartilhados entre aplicações.', en: 'Tokens, accessible components and docs, from Figma to code, shared across apps.', es: 'Tokens, componentes accesibles y documentación, de Figma al código, compartidos entre aplicaciones.' },
+      problem: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, solution: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, arch: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, challenges: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, result: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }
+    },
+    {
+      id: 'observabilidade', title: 'Painel de saúde dos microsserviços', status: 'wip', art: 'chart', tags: ['Spring Boot', 'Docker', 'Angular'],
+      cat: 'Full Stack', emoji: '📈', tone: ['#1f6f5c', '#08211b', '#8fe0c6'],
+      desc: { pt: 'Latência, erros e filas de cada serviço num só lugar, para achar o gargalo antes do cliente.', en: 'Latency, errors and queues for every service in one place, to find the bottleneck before the client does.', es: 'Latencia, errores y colas de cada servicio en un solo lugar, para encontrar el cuello de botella antes que el cliente.' },
+      problem: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, solution: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, arch: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, challenges: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }, result: { pt: 'Em planejamento.', en: 'In planning.', es: 'En planificación.' }
     }
   ],
 
-  /* Trajetória: "d" é o resumo de uma linha; "points" são os destaques (até 4), abertos em "Saiba mais".
+  /* Trajetória: "d" é o resumo de uma linha; "points" são os destaques (até 5), abertos em "Saiba mais".
      "logos" mostra selos de empresas/órgãos com que houve integração; "featured" fixa no topo com destaque. */
   timeline: {
     work: [
       {
         when: { pt: '2026 — hoje', en: '2026 — present', es: '2026 — hoy' },
         t: { pt: 'Consultora de Soluções III (Pleno)', en: 'Solutions Consultant III (Mid-level)', es: 'Consultora de Soluciones III (Semi-senior)' }, org: 'Capgemini · São Paulo, SP',
-        d: { pt: 'Front-end em Angular e back-end em Java para um cliente do setor financeiro e de seguros.', en: 'Angular front-end and Java back-end for a client in the financial and insurance sector.', es: 'Front-end en Angular y back-end en Java para un cliente del sector financiero y de seguros.' },
+        d: { pt: 'Desenvolvimento fullstack para um grande cliente do setor financeiro e de seguros: front-end em Angular e microsserviços em Java.', en: 'Full stack development for a major client in the financial and insurance sector: Angular front-end and Java microservices.', es: 'Desarrollo fullstack para un gran cliente del sector financiero y de seguros: front-end en Angular y microservicios en Java.' },
         logos: ['bradesco'], logosTitle: { pt: 'Cliente', en: 'Client', es: 'Cliente' },
         points: [
-          { pt: 'Desenvolvimento front-end com Angular para cliente do setor financeiro e de seguros, com atividades específicas de back-end em Java.', en: 'Front-end development with Angular for a client in the financial and insurance sector, with specific back-end tasks in Java.', es: 'Desarrollo front-end con Angular para un cliente del sector financiero y de seguros, con tareas específicas de back-end en Java.' },
-          { pt: 'Microsserviços criados do zero, com integração ao BFF (Backend for Frontend) e a sistemas externos.', en: 'Microservices built from scratch, integrated with the BFF (Backend for Frontend) and external systems.', es: 'Microservicios creados desde cero, integrados al BFF (Backend for Frontend) y a sistemas externos.' },
-          { pt: 'Interfaces web e mobile fiéis ao design, com práticas de acessibilidade e testes no Mobile Center.', en: 'Web and mobile interfaces faithful to the design, with accessibility practices and testing in Mobile Center.', es: 'Interfaces web y móviles fieles al diseño, con prácticas de accesibilidad y pruebas en Mobile Center.' },
-          { pt: 'Correção de bugs e acompanhamento de implantações em produção.', en: 'Bug fixing and follow-up of production deployments.', es: 'Corrección de bugs y seguimiento de despliegues en producción.' }
+          { pt: 'Microsserviços em Java/Spring Boot criados do zero, integrados ao BFF (Backend for Frontend) e a sistemas externos, em um ambiente de alto volume e regras de negócio rígidas.', en: 'Java/Spring Boot microservices built from scratch, integrated with the BFF (Backend for Frontend) and external systems, in a high-volume environment with strict business rules.', es: 'Microservicios en Java/Spring Boot creados desde cero, integrados al BFF (Backend for Frontend) y a sistemas externos, en un entorno de alto volumen y reglas de negocio estrictas.' },
+          { pt: 'Telas web e mobile em Angular fiéis ao design, com foco em acessibilidade e testes em dispositivos reais no Mobile Center.', en: 'Angular web and mobile screens true to the design, focused on accessibility and tested on real devices in Mobile Center.', es: 'Pantallas web y móviles en Angular fieles al diseño, con foco en accesibilidad y pruebas en dispositivos reales en Mobile Center.' },
+          { pt: 'Atuação de ponta a ponta nas demandas: entendimento da regra de negócio, implementação, testes e acompanhamento da implantação.', en: 'End-to-end ownership of each task: understanding the business rule, implementation, testing and deployment follow-up.', es: 'Actuación de punta a punta en cada demanda: comprensión de la regla de negocio, implementación, pruebas y seguimiento del despliegue.' },
+          { pt: 'Sustentação em produção: análise de incidentes, correção de bugs e melhorias contínuas junto ao time.', en: 'Production support: incident analysis, bug fixing and continuous improvements with the team.', es: 'Soporte en producción: análisis de incidentes, corrección de bugs y mejoras continuas junto al equipo.' }
         ]
       },
       {
         when: { pt: '2024 — 2026', en: '2024 — 2026', es: '2024 — 2026' },
         t: { pt: 'Desenvolvedora de Software Fullstack', en: 'Full Stack Software Developer', es: 'Desarrolladora de Software Fullstack' }, org: 'Muralis Tecnologia · São Paulo, SP',
-        d: { pt: 'Desenvolvimento fullstack de sistemas em produção: microsserviços em Java/Spring Boot e interfaces em React.', en: 'Full stack development of production systems: Java/Spring Boot microservices and React interfaces.', es: 'Desarrollo fullstack de sistemas en producción: microservicios en Java/Spring Boot e interfaces en React.' },
-        logos: ['itau', 'bb', 'receita'],
+        d: { pt: 'Sistemas em produção para bancos e órgãos públicos: microsserviços em Java/Spring Boot, integrações críticas e interfaces em React.', en: 'Production systems for banks and public agencies: Java/Spring Boot microservices, critical integrations and React interfaces.', es: 'Sistemas en producción para bancos y organismos públicos: microservicios en Java/Spring Boot, integraciones críticas e interfaces en React.' },
+        logos: ['itau', 'bb', 'receita', 'guarulhos'],
         points: [
-          { pt: 'Integrações bancárias em produção com Itaú e Banco do Brasil.', en: 'Production banking integrations with Itaú and Banco do Brasil.', es: 'Integraciones bancarias en producción con Itaú y Banco do Brasil.' },
-          { pt: 'Alterações em APIs integradas à Receita Federal.', en: 'Changes to APIs integrated with the Brazilian Federal Revenue Service (Receita Federal).', es: 'Cambios en APIs integradas a la Receita Federal (hacienda de Brasil).' },
-          { pt: 'Microsserviços em Java e Spring Boot com arquitetura hexagonal e APIs REST: novas funcionalidades e correção de bugs.', en: 'Java and Spring Boot microservices with hexagonal architecture and REST APIs: new features and bug fixes.', es: 'Microservicios en Java y Spring Boot con arquitectura hexagonal y APIs REST: nuevas funcionalidades y corrección de bugs.' },
-          { pt: 'Interfaces em React.js com componentes reutilizáveis, decisões técnicas e rotina ágil (sprints e estimativas).', en: 'React.js interfaces with reusable components, technical decisions and an agile routine (sprints and estimates).', es: 'Interfaces en React.js con componentes reutilizables, decisiones técnicas y rutina ágil (sprints y estimaciones).' }
+          { pt: 'Integrações bancárias em produção com Itaú e Banco do Brasil, com várias entregas e evoluções ao longo do projeto.', en: 'Production banking integrations with Itaú and Banco do Brasil, with many deliveries and improvements over the project.', es: 'Integraciones bancarias en producción con Itaú y Banco do Brasil, con varias entregas y mejoras a lo largo del proyecto.' },
+          { pt: 'Integrações com órgãos públicos: evolução de APIs ligadas à Receita Federal e integração em produção com a Prefeitura de Guarulhos.', en: 'Public sector integrations: evolving APIs connected to the Federal Revenue Service (Receita Federal) and a production integration with the City of Guarulhos.', es: 'Integraciones con organismos públicos: evolución de APIs conectadas a la Receita Federal y una integración en producción con la Alcaldía de Guarulhos.' },
+          { pt: 'Microsserviços em Java e Spring Boot com arquitetura hexagonal e APIs REST: novas funcionalidades, correções e evolução contínua.', en: 'Java and Spring Boot microservices with hexagonal architecture and REST APIs: new features, fixes and continuous improvement.', es: 'Microservicios en Java y Spring Boot con arquitectura hexagonal y APIs REST: nuevas funcionalidades, correcciones y evolución continua.' },
+          { pt: 'Interfaces em React.js com componentes reutilizáveis, conectadas às APIs do back-end.', en: 'React.js interfaces with reusable components, connected to the back-end APIs.', es: 'Interfaces en React.js con componentes reutilizables, conectadas a las APIs del back-end.' },
+          { pt: 'Participação nas decisões técnicas e na rotina ágil: refinamentos, estimativas e entregas por sprint.', en: 'Part of technical decisions and the agile routine: refinements, estimates and sprint deliveries.', es: 'Participación en las decisiones técnicas y en la rutina ágil: refinamientos, estimaciones y entregas por sprint.' }
         ]
       },
       {
         when: { pt: '2025 — hoje', en: '2025 — present', es: '2025 — hoy' },
         t: { pt: 'Desenvolvedora Web e Designer', en: 'Web Developer & Designer', es: 'Desarrolladora Web y Diseñadora' }, org: 'Freelancer · Remoto',
-        d: { pt: 'Projetos para clientes: sites, protótipos e identidade visual.', en: 'Client projects: websites, prototypes and visual identity.', es: 'Proyectos para clientes: sitios, prototipos e identidad visual.' },
+        d: { pt: 'Projetos sob medida para clientes, do design à publicação: sites, protótipos e identidade visual.', en: 'Tailor-made client projects, from design to launch: websites, prototypes and visual identity.', es: 'Proyectos a medida para clientes, del diseño a la publicación: sitios, prototipos e identidad visual.' },
         points: [
-          { pt: 'Landing pages com integração de formulários e automação de e-mails.', en: 'Landing pages with form integration and e-mail automation.', es: 'Landing pages con integración de formularios y automatización de correos.' },
-          { pt: 'Protótipos UX/UI no Figma com design systems e boas práticas de usabilidade.', en: 'UX/UI prototypes in Figma using design systems and usability best practices.', es: 'Prototipos UX/UI en Figma con design systems y buenas prácticas de usabilidad.' },
-          { pt: 'Identidades visuais e logotipos vetorizados.', en: 'Visual identities and vector logos.', es: 'Identidades visuales y logotipos vectorizados.' }
+          { pt: 'Landing pages responsivas com formulários integrados e automação de e-mails, do layout à publicação.', en: 'Responsive landing pages with integrated forms and e-mail automation, from layout to launch.', es: 'Landing pages responsivas con formularios integrados y automatización de correos, del diseño a la publicación.' },
+          { pt: 'Protótipos UX/UI no Figma com design system, fluxos de navegação e boas práticas de usabilidade.', en: 'UX/UI prototypes in Figma with a design system, navigation flows and usability best practices.', es: 'Prototipos UX/UI en Figma con design system, flujos de navegación y buenas prácticas de usabilidad.' },
+          { pt: 'Identidades visuais e logotipos vetorizados do zero, incluindo a própria marca VGP.', en: 'Visual identities and logos vectorized from scratch, including my own VGP brand.', es: 'Identidades visuales y logotipos vectorizados desde cero, incluida mi propia marca VGP.' },
+          { pt: 'Atendimento direto ao cliente: levantamento de necessidades, proposta e ajustes até a entrega.', en: 'Working directly with clients: gathering needs, proposals and adjustments through delivery.', es: 'Atención directa al cliente: relevamiento de necesidades, propuesta y ajustes hasta la entrega.' }
         ]
       },
       {
         when: { pt: '2022 — 2023', en: '2022 — 2023', es: '2022 — 2023' },
         t: { pt: 'Desenvolvedora de Software (Estágio)', en: 'Software Developer (Intern)', es: 'Desarrolladora de Software (Pasantía)' }, org: 'Muralis Tecnologia · São Paulo, SP',
-        d: { pt: 'Primeiro contato com projetos reais: aplicações web e mobile, banco de dados e documentação.', en: 'First contact with real projects: web and mobile apps, databases and documentation.', es: 'Primer contacto con proyectos reales: aplicaciones web y móviles, bases de datos y documentación.' },
+        d: { pt: 'Primeiros projetos reais, em aplicações web e mobile, banco de dados e documentação: o começo que levou à vaga de desenvolvedora fullstack na mesma empresa.', en: 'First real projects, in web and mobile apps, databases and documentation: the start that led to a full stack developer role at the same company.', es: 'Primeros proyectos reales, en aplicaciones web y móviles, bases de datos y documentación: el comienzo que llevó al puesto de desarrolladora fullstack en la misma empresa.' },
         points: [
-          { pt: 'Suporte ao desenvolvimento de aplicações web e mobile, com correção de bugs e novas funcionalidades.', en: 'Support for web and mobile app development, with bug fixes and new features.', es: 'Apoyo en el desarrollo de aplicaciones web y móviles, con corrección de bugs y nuevas funcionalidades.' },
-          { pt: 'Análise e manutenção de banco de dados.', en: 'Database analysis and maintenance.', es: 'Análisis y mantenimiento de bases de datos.' },
-          { pt: 'Documentação técnica e funcional a partir das necessidades do negócio.', en: 'Technical and functional documentation based on business needs.', es: 'Documentación técnica y funcional a partir de las necesidades del negocio.' }
+          { pt: 'Novas funcionalidades e correção de bugs em aplicações web e mobile de clientes.', en: 'New features and bug fixes in client web and mobile applications.', es: 'Nuevas funcionalidades y corrección de bugs en aplicaciones web y móviles de clientes.' },
+          { pt: 'Consultas, análise e manutenção de bancos de dados relacionais.', en: 'Queries, analysis and maintenance of relational databases.', es: 'Consultas, análisis y mantenimiento de bases de datos relacionales.' },
+          { pt: 'Documentação técnica e funcional a partir das necessidades do negócio.', en: 'Technical and functional documentation based on business needs.', es: 'Documentación técnica y funcional a partir de las necesidades del negocio.' },
+          { pt: 'Primeiro contato com a rotina ágil e o versionamento com Git em projetos reais.', en: 'First contact with the agile routine and Git version control on real projects.', es: 'Primer contacto con la rutina ágil y el versionado con Git en proyectos reales.' }
         ]
       }
     ],
     edu: [
       {
         when: { pt: '2021 — 2024', en: '2021 — 2024', es: '2021 — 2024' }, t: { pt: 'Análise e Desenvolvimento de Sistemas', en: 'Systems Analysis and Development', es: 'Análisis y Desarrollo de Sistemas' }, org: 'FATEC Ferraz de Vasconcelos · São Paulo, SP',
-        d: { pt: 'Graduação tecnológica com foco em desenvolvimento de software.', en: 'Technology degree focused on software development.', es: 'Carrera tecnológica enfocada en desarrollo de software.' },
+        d: { pt: 'Graduação tecnológica em desenvolvimento de software, do levantamento de requisitos ao sistema em funcionamento.', en: 'Technology degree in software development, from gathering requirements to a working system.', es: 'Carrera tecnológica en desarrollo de software, del relevamiento de requisitos al sistema en funcionamiento.' },
         hl: { pt: 'Destaque acadêmico 2x com bolsa de intercâmbio internacional (EUA)', en: 'Two-time academic highlight with an international exchange scholarship (USA)', es: 'Destacada académicamente 2 veces con beca de intercambio internacional (EE. UU.)' },
         points: [
-          { pt: 'Aplicações web e mobile fullstack com metodologias ágeis (Scrum).', en: 'Full stack web and mobile applications using agile methods (Scrum).', es: 'Aplicaciones web y móviles fullstack con metodologías ágiles (Scrum).' },
-          { pt: 'Análise de requisitos, modelagem de sistemas e desenvolvimento de software.', en: 'Requirements analysis, systems modeling and software development.', es: 'Análisis de requisitos, modelado de sistemas y desarrollo de software.' }
+          { pt: 'Base em programação e engenharia de software: algoritmos, estruturas de dados, programação orientada a objetos e engenharia de software.', en: 'Grounding in programming and software engineering: algorithms, data structures, object-oriented programming and software engineering.', es: 'Base en programación e ingeniería de software: algoritmos, estructuras de datos, programación orientada a objetos e ingeniería de software.' },
+          { pt: 'Banco de dados, sistemas operacionais, redes de computadores e segurança da informação.', en: 'Databases, operating systems, computer networks and information security.', es: 'Bases de datos, sistemas operativos, redes de computadoras y seguridad de la información.' },
+          { pt: 'Aplicações web e mobile fullstack em equipe, com Scrum, interação humano-computador e inteligência artificial.', en: 'Full stack web and mobile applications built in teams with Scrum, plus human-computer interaction and artificial intelligence.', es: 'Aplicaciones web y móviles fullstack en equipo, con Scrum, interacción humano-computadora e inteligencia artificial.' },
+          { pt: 'Análise de requisitos, modelagem de sistemas (UML), gestão de projetos e seis semestres de inglês.', en: 'Requirements analysis, systems modeling (UML), project management and six semesters of English.', es: 'Análisis de requisitos, modelado de sistemas (UML), gestión de proyectos y seis semestres de inglés.' }
         ]
       },
       {
         when: { pt: '2019 — 2021', en: '2019 — 2021', es: '2019 — 2021' }, t: { pt: 'Técnico em Desenvolvimento de Sistemas', en: 'Systems Development Technician', es: 'Técnico en Desarrollo de Sistemas' }, org: 'ETEC Guaianases · São Paulo, SP',
-        d: { pt: 'Curso técnico com aplicações web e mobile e modelagem de banco de dados.', en: 'Technical course with web and mobile apps and database modeling.', es: 'Curso técnico con aplicaciones web y móviles y modelado de bases de datos.' }
+        d: { pt: 'Curso técnico com a base do desenvolvimento: lógica, programação web e mobile, banco de dados e projeto de sistemas.', en: 'Technical course covering the foundations of development: logic, web and mobile programming, databases and systems design.', es: 'Curso técnico con la base del desarrollo: lógica, programación web y móvil, bases de datos y diseño de sistemas.' },
+        points: [
+          { pt: 'Lógica e técnicas de programação, algoritmos e fundamentos da informática.', en: 'Programming logic and techniques, algorithms and computing fundamentals.', es: 'Lógica y técnicas de programación, algoritmos y fundamentos de informática.' },
+          { pt: 'Programação web e desenvolvimento de aplicativos mobile.', en: 'Web programming and mobile app development.', es: 'Programación web y desarrollo de aplicaciones móviles.' },
+          { pt: 'Banco de dados, análise e projeto de sistemas, qualidade e testes de software.', en: 'Databases, systems analysis and design, software quality and testing.', es: 'Bases de datos, análisis y diseño de sistemas, calidad y pruebas de software.' },
+          { pt: 'Design digital e TCC desenvolvido em equipe, do planejamento à apresentação.', en: 'Digital design and a team capstone project, from planning to presentation.', es: 'Diseño digital y TCC desarrollado en equipo, de la planificación a la presentación.' }
+        ]
       }
     ]
   },
 
+  /* O que eu ofereço: m = número em destaque (use só números reais), res = resultados, stack = tecnologias */
   services: [
-    { t: { pt: 'Landing pages e sites', en: 'Landing pages & websites', es: 'Landing pages y sitios web' }, d: { pt: 'Páginas rápidas, com formulários integrados e automação de e-mails.', en: 'Fast pages with integrated forms and e-mail automation.', es: 'Páginas rápidas, con formularios integrados y automatización de correos.' } },
-    { t: { pt: 'Arquitetura back-end e microsserviços', en: 'Back-end architecture & microservices', es: 'Arquitectura back-end y microservicios' }, d: { pt: 'Microsserviços em Java/Spring Boot com mensageria (filas e Kafka), padrão SAGA, arquitetura hexagonal e integrações com sistemas externos, bancos e BFF.', en: 'Java/Spring Boot microservices with messaging (queues and Kafka), the SAGA pattern, hexagonal architecture and integrations with external systems, banks and BFFs.', es: 'Microservicios en Java/Spring Boot con mensajería (colas y Kafka), patrón SAGA, arquitectura hexagonal e integraciones con sistemas externos, bancos y BFF.' } },
-    { t: { pt: 'UX/UI e protótipos', en: 'UX/UI & prototypes', es: 'UX/UI y prototipos' }, d: { pt: 'Protótipos no Figma com design system e foco em usabilidade.', en: 'Figma prototypes with a design system and a focus on usability.', es: 'Prototipos en Figma con design system y foco en la usabilidad.' } }
+    {
+      file: 'back-end.md',
+      t: { pt: 'Back-end, APIs e integrações', en: 'Back-end, APIs & integrations', es: 'Back-end, APIs e integraciones' },
+      d: { pt: 'APIs e microsserviços em Java/Spring Boot feitos para produção: seguros, testáveis e fáceis de evoluir. Experiência em integrações críticas com bancos e órgãos públicos, onde cada dado precisa chegar certo.', en: 'Java/Spring Boot APIs and microservices built for production: secure, testable and easy to evolve. Experience with critical integrations with banks and public agencies, where every piece of data has to arrive right.', es: 'APIs y microservicios en Java/Spring Boot hechos para producción: seguros, testeables y fáciles de evolucionar. Experiencia en integraciones críticas con bancos y organismos públicos, donde cada dato tiene que llegar bien.' },
+      res: [
+        { pt: 'Segurança: autenticação e autorização, validação de dados e proteção de informações sensíveis', en: 'Security: authentication and authorization, data validation and protection of sensitive information', es: 'Seguridad: autenticación y autorización, validación de datos y protección de información sensible' },
+        { pt: 'APIs REST claras, documentadas e versionadas', en: 'Clear, documented and versioned REST APIs', es: 'APIs REST claras, documentadas y versionadas' },
+        { pt: 'Integração com sistemas externos (bancos como Itaú e Banco do Brasil, órgãos públicos como Receita Federal e Prefeitura de Guarulhos, envio de e-mails e serviços de terceiros), com tratamento de falhas', en: 'Integration with external systems (banks such as Itaú and Banco do Brasil, public agencies such as Receita Federal and the City of Guarulhos, e-mail delivery and third-party services), with failure handling', es: 'Integración con sistemas externos (bancos como Itaú y Banco do Brasil, organismos públicos como la Receita Federal y la Alcaldía de Guarulhos, envío de correos y servicios de terceros), con manejo de fallas' },
+        { pt: 'Arquitetura hexagonal e código limpo, pronto para crescer', en: 'Hexagonal architecture and clean code, ready to grow', es: 'Arquitectura hexagonal y código limpio, listo para crecer' },
+        { pt: 'Mensageria (filas e Kafka) e padrão SAGA para processos distribuídos', en: 'Messaging (queues and Kafka) and the SAGA pattern for distributed processes', es: 'Mensajería (colas y Kafka) y patrón SAGA para procesos distribuidos' },
+        { pt: 'Modelagem de banco de dados, testes automatizados e CI/CD', en: 'Database modeling, automated tests and CI/CD', es: 'Modelado de bases de datos, pruebas automatizadas y CI/CD' },
+        { pt: 'Implantação acompanhada e sustentação em produção', en: 'Supported deployments and production maintenance', es: 'Despliegues acompañados y soporte en producción' }
+      ],
+      stack: ['Java', 'Spring Boot', 'Hibernate', 'Kafka', 'PostgreSQL', 'Docker']
+    },
+    {
+      file: 'front-end.md',
+      t: { pt: 'Front-end web e mobile', en: 'Web & mobile front-end', es: 'Front-end web y móvil' },
+      d: { pt: 'Interfaces em Angular e React fiéis ao design, rápidas e acessíveis, com componentes reutilizáveis que deixam as próximas entregas mais rápidas. Experiência em produtos do setor financeiro e de seguros.', en: 'Angular and React interfaces true to the design, fast and accessible, with reusable components that speed up every next delivery. Experience with products in the financial and insurance sector.', es: 'Interfaces en Angular y React fieles al diseño, rápidas y accesibles, con componentes reutilizables que agilizan las próximas entregas. Experiencia en productos del sector financiero y de seguros.' },
+      m: { n: '4+', l: { pt: 'anos de interfaces em produção', en: 'years of interfaces in production', es: 'años de interfaces en producción' } },
+      res: [
+        { pt: 'Telas fiéis ao Figma, responsivas de verdade, na web e no mobile', en: 'Screens true to Figma, truly responsive, on web and mobile', es: 'Pantallas fieles a Figma, realmente responsivas, en web y móvil' },
+        { pt: 'Acessibilidade e testes em dispositivos reais (Mobile Center)', en: 'Accessibility and testing on real devices (Mobile Center)', es: 'Accesibilidad y pruebas en dispositivos reales (Mobile Center)' },
+        { pt: 'Componentes reutilizáveis e design system no código', en: 'Reusable components and a design system in code', es: 'Componentes reutilizables y design system en el código' },
+        { pt: 'Formulários e validações à prova de erro', en: 'Error-proof forms and validation', es: 'Formularios y validaciones a prueba de errores' },
+        { pt: 'Integração com APIs e BFF, com estados de carregamento e erro bem tratados', en: 'API and BFF integration, with loading and error states handled well', es: 'Integración con APIs y BFF, con estados de carga y error bien resueltos' },
+        { pt: 'Performance: carregamento rápido e código organizado', en: 'Performance: fast loading and organized code', es: 'Rendimiento: carga rápida y código organizado' }
+      ],
+      stack: ['Angular', 'React.js', 'TypeScript', 'SASS', 'Material UI']
+    },
+    {
+      file: 'landing-pages.md',
+      t: { pt: 'Landing pages e sites', en: 'Landing pages & websites', es: 'Landing pages y sitios web' },
+      d: { pt: 'Sites rápidos e pensados para converter: do layout à publicação, com formulários conectados e e-mails automáticos para nenhum contato se perder.', en: 'Fast websites designed to convert: from layout to launch, with connected forms and automatic e-mails so no lead gets lost.', es: 'Sitios rápidos y pensados para convertir: del diseño a la publicación, con formularios conectados y correos automáticos para que ningún contacto se pierda.' },
+      res: [
+        { pt: 'Layout pensado para conversão, com chamadas claras', en: 'Conversion-focused layout with clear calls to action', es: 'Diseño enfocado en conversión, con llamados claros' },
+        { pt: 'Responsivas, do celular ao desktop', en: 'Responsive, from phone to desktop', es: 'Responsivas, del móvil al escritorio' },
+        { pt: 'Carregamento rápido e SEO técnico', en: 'Fast loading and technical SEO', es: 'Carga rápida y SEO técnico' },
+        { pt: 'Formulários integrados e automação de e-mails', en: 'Integrated forms and e-mail automation', es: 'Formularios integrados y automatización de correos' },
+        { pt: 'Identidade visual e logotipo, se o projeto pedir', en: 'Visual identity and logo, if the project needs it', es: 'Identidad visual y logotipo, si el proyecto lo pide' },
+        { pt: 'Publicação e domínio configurados', en: 'Launch and domain set up', es: 'Publicación y dominio configurados' }
+      ],
+      stack: ['HTML/CSS', 'JavaScript', 'Angular', 'Figma']
+    },
+    {
+      file: 'ux-ui.md',
+      t: { pt: 'UX/UI, protótipos e identidade visual', en: 'UX/UI, prototypes & visual identity', es: 'UX/UI, prototipos e identidad visual' },
+      d: { pt: 'Do problema à tela validada: fluxos, wireframes e protótipos navegáveis no Figma, com um design system pronto para o desenvolvimento. E, como quem desenha também programa, o que é aprovado vira código sem perder nada no caminho.', en: 'From the problem to a validated screen: flows, wireframes and clickable Figma prototypes, with a design system ready for development. And since the person designing also codes, what gets approved becomes code without losing anything along the way.', es: 'Del problema a la pantalla validada: flujos, wireframes y prototipos navegables en Figma, con un design system listo para el desarrollo. Y como quien diseña también programa, lo aprobado se vuelve código sin perder nada en el camino.' },
+      res: [
+        { pt: 'Fluxos e jornada do usuário mapeados', en: 'Mapped user flows and journeys', es: 'Flujos y recorrido del usuario mapeados' },
+        { pt: 'Wireframes e protótipos navegáveis', en: 'Wireframes and clickable prototypes', es: 'Wireframes y prototipos navegables' },
+        { pt: 'Design system documentado: cores, tipografia e componentes', en: 'Documented design system: colors, typography and components', es: 'Design system documentado: colores, tipografía y componentes' },
+        { pt: 'Logotipos vetorizados do zero, linha por linha', en: 'Logos vectorized from scratch, line by line', es: 'Logotipos vectorizados desde cero, línea por línea' },
+        { pt: 'Entrega sem ruído entre design e código', en: 'Smooth handoff between design and code', es: 'Entrega sin ruido entre diseño y código' }
+      ],
+      stack: ['Figma']
+    }
   ],
 
   /* Badges digitais (ex.: Credly). img: imagem da badge (png/svg) · url: link de verificação. */
@@ -639,21 +779,22 @@ export const DATA: PortfolioData = {
     { kind: 'course', t: 'App Development', org: 'MadCode · Estação Hack (Facebook) · 32h', date: 'Out/2019', img: 'assets/certs/app-development-madcode.webp', url: '' }
   ],
 
+  /* Depoimentos: a seção foi tirada do site; os dados ficam aqui para voltar quando houver depoimentos reais. */
   testimonials: [
     { q: { pt: 'Depoimento de um colega ou líder (copie do LinkedIn, com permissão).', en: 'Testimonial from a colleague or lead (copy from LinkedIn, with permission).', es: 'Testimonio de un colega o líder (cópialo de LinkedIn, con permiso).' }, who: 'Nome Sobrenome', role: 'Tech Lead, Muralis Tecnologia' },
     { q: { pt: 'Outro depoimento.', en: 'Another testimonial.', es: 'Otro testimonio.' }, who: 'Nome Sobrenome', role: 'Cliente freelancer' }
   ],
 
   contacts: [
-    { n: 'LinkedIn', slug: 'linkedin', h: '/in/vitoria-goncalves-passos', url: 'https://linkedin.com/in/vitoria-goncalves-passos' },
+    { n: 'LinkedIn', slug: 'linkedin', h: '/in/vitória-gonçalves-passos', url: 'https://www.linkedin.com/in/vit%C3%B3ria-gon%C3%A7alves-passos/' },
     { n: 'GitHub', slug: 'github', h: '@vitoriaGoncalves08', url: 'https://github.com/vitoriaGoncalves08' },
     { n: 'WhatsApp', slug: 'whatsapp', h: '+55 11 94365-8985', url: 'https://wa.me/5511943658985' },
-    { n: 'Instagram', slug: 'instagram', h: '@seu.usuario', url: 'https://instagram.com/seu.usuario' }
+    { n: 'Instagram', slug: 'instagram', h: '@vigoncalves_p', url: 'https://www.instagram.com/vigoncalves_p/' }
   ],
 
   /* Base do assistente "Dúvidas?" (modo offline, por palavras-chave). Para IA real, defina CHAT_ENDPOINT em main.js. */
   faq: [
-    { k: ['microsserviço', 'microservice', 'microservicio', 'saga', 'kafka', 'hexagonal'], a: { pt: 'Vitória cria microsserviços em Java e Spring Boot: hoje na Capgemini, com integração ao BFF e a sistemas externos, e antes na Muralis Tecnologia, com arquitetura hexagonal e integrações bancárias em produção. Também tem projetos próprios com Kafka e o padrão SAGA.', en: 'Vitória builds Java and Spring Boot microservices: today at Capgemini, integrated with the BFF and external systems, and before at Muralis Tecnologia, with hexagonal architecture and production banking integrations. She also has personal projects with Kafka and the SAGA pattern.', es: 'Vitória crea microservicios en Java y Spring Boot: hoy en Capgemini, integrados al BFF y a sistemas externos, y antes en Muralis Tecnologia, con arquitectura hexagonal e integraciones bancarias en producción. También tiene proyectos propios con Kafka y el patrón SAGA.' } },
+    { k: ['microsserviço', 'microservice', 'microservicio', 'saga', 'kafka', 'hexagonal'], a: { pt: 'Vitória cria microsserviços em Java e Spring Boot: hoje na Capgemini, com integração ao BFF e a sistemas externos, e antes na Muralis Tecnologia, com arquitetura hexagonal e integrações em produção com bancos (Itaú e Banco do Brasil) e órgãos públicos (Receita Federal e Prefeitura de Guarulhos). Também tem projetos próprios com Kafka e o padrão SAGA.', en: 'Vitória builds Java and Spring Boot microservices: today at Capgemini, integrated with the BFF and external systems, and before at Muralis Tecnologia, with hexagonal architecture and production integrations with banks (Itaú and Banco do Brasil) and public agencies (Receita Federal and the City of Guarulhos). She also has personal projects with Kafka and the SAGA pattern.', es: 'Vitória crea microservicios en Java y Spring Boot: hoy en Capgemini, integrados al BFF y a sistemas externos, y antes en Muralis Tecnologia, con arquitectura hexagonal e integraciones en producción con bancos (Itaú y Banco do Brasil) y organismos públicos (Receita Federal y la Alcaldía de Guarulhos). También tiene proyectos propios con Kafka y el patrón SAGA.' } },
     { k: ['disponível', 'disponivel', 'disponible', 'available', 'vaga', 'vacante', 'freela', 'hire', 'contrat'], a: { pt: 'Ela atua como freelancer e está aberta a conversas. Fale pelo formulário de contato.', en: 'She freelances and is open to conversations. Reach out via the contact form.', es: 'Trabaja como freelancer y está abierta a conversar. Escríbele por el formulario de contacto.' } },
     { k: ['react', 'front', 'angular'], a: { pt: 'No front-end ela usa React.js, HTML, CSS/SASS e Material UI, com foco em componentes reutilizáveis e performance.', en: 'On the front-end she uses React.js, HTML, CSS/SASS and Material UI, focusing on reusable components and performance.', es: 'En el front-end usa React.js, HTML, CSS/SASS y Material UI, con foco en componentes reutilizables y rendimiento.' } },
     { k: ['stack', 'tecnologia', 'tecnología', 'skill', 'technolog'], a: { pt: 'Java, Spring Boot, Hibernate, React.js, JavaScript, Node.js, MySQL, SQL Server, PostgreSQL, Git e CI/CD, entre outras.', en: 'Java, Spring Boot, Hibernate, React.js, JavaScript, Node.js, MySQL, SQL Server, PostgreSQL, Git and CI/CD, among others.', es: 'Java, Spring Boot, Hibernate, React.js, JavaScript, Node.js, MySQL, SQL Server, PostgreSQL, Git y CI/CD, entre otras.' } },
