@@ -1109,3 +1109,8 @@ body.has-cursor .fx-side button{cursor:none}
   .svc-view{height:auto}
 }
 @media (prefers-reduced-motion:reduce){.svc-ed .fx-main{animation:none}}
+
+/* rodapé no mesmo tom escuro da faixa dos Serviços (segue a cor de detalhe) */
+.footer{background:var(--wine);--fg:#f4ede6;--mut:#bdb8ad;--line:rgba(255,255,255,.2);color:var(--mut);border-top:0;padding:40px 0 108px}
+.footer a{color:var(--fg);transition:opacity .2s}
+.footer a:hover{opacity:.7}
