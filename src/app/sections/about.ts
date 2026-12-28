@@ -12,8 +12,8 @@ type Tab = 'pro' | 'me';
  * Sobre, em duas abas:
  * - Profissional: texto, números e idiomas.
  * - No Profissional, "sobre este portfólio": apresenta a logo e abre, logo abaixo, a construção dela (app-logo-process).
- * - Pessoal: "Fora do código" como um mural no estilo Pinterest — um cartão por tema, com as fotos em colagem
- *   e, embaixo, o que o hobby traz para o código. Não abre nada ao clicar.
+ * - Pessoal: "Fora do código" como um mural no estilo Pinterest — um cartão por tema, só com as fotos em colagem;
+ *   o título e o que o hobby traz para o código sobem sobre as fotos ao passar o mouse (no celular, ao tocar).
  * Fotos dos temas: DATA.hobbies[].photos (public/assets/personal).
  */
 @Component({
@@ -81,15 +81,20 @@ type Tab = 'pro' | 'me';
             <!-- mural: um cartão por tema, com todas as fotos em colagem e o que o hobby traz para o código -->
             <div class="boards">
               @for (h of data.hobbies; track $index; let i = $index) {
-                <article class="board" [attr.data-n]="h.photos?.length ?? 0" [style.--d]="i">
+                <article class="board" [attr.data-n]="h.photos?.length ?? 0" [style.--d]="i" [class.on]="meOn() === i"
+                         tabindex="0" [attr.aria-label]="i18n.tr(h.t)"
+                         (click)="meOn.set(meOn() === i ? -1 : i)" (keydown.enter)="meOn.set(meOn() === i ? -1 : i)">
                   <div class="cover">
                     @for (p of h.photos ?? []; track p) {<img [src]="p" [alt]="i18n.tr(h.t)" loading="lazy" />}
                   </div>
+                  <!-- sobe sobre as fotos ao passar o mouse (no celular: o título fica à mostra e o resto abre ao tocar) -->
                   <div class="b-meta">
                     <strong>{{ i18n.tr(h.t) }}</strong>
-                    @if (h.tech) {<small class="mono">{{ i18n.tr(h.tech) }}</small>}
-                    <span class="mono b-take"><span class="sl">//</span> {{ i18n.t('expo_take') }}</span>
-                    <ul class="b-gains">@for (g of h.gains; track $index) {<li>{{ i18n.tr(g) }}</li>}</ul>
+                    <div class="b-rest">
+                      @if (h.tech) {<small class="mono">{{ i18n.tr(h.tech) }}</small>}
+                      <span class="mono b-take">// {{ i18n.t('expo_take') }}</span>
+                      <ul class="b-gains">@for (g of h.gains; track $index) {<li>{{ i18n.tr(g) }}</li>}</ul>
+                    </div>
                   </div>
                 </article>
               }
@@ -106,6 +111,8 @@ export class About {
   protected readonly tab = signal<Tab>('pro');
   /** painel "Do papel ao vetor" aberto */
   protected readonly lp = signal(false);
+  /** quadro do mural aberto pelo toque (celular) ou pelo teclado */
+  protected readonly meOn = signal(-1);
 
   protected toggleLp(): void {
     this.lp.update((v) => !v);

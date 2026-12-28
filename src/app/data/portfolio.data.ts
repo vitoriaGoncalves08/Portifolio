@@ -13,8 +13,8 @@ export const DATA: PortfolioData = {
       search_ph: 'Buscar por nome, descrição ou tag…', f_cat: 'Categoria', f_tech: 'Tecnologia', clear: 'Limpar filtros',
       no_results: 'Nenhum projeto encontrado. Tente outro termo.', found: 'projetos',
       statement: 'Transformo ideias complexas em sistemas simples, rápidos e prontos para crescer.',
-      lp_title: 'Do papel ao vetor', lp_open: 'Ver como a logo nasceu', lp_close: 'Fechar', pb_k: '// sobre este portfólio', pb_text: 'Este site foi feito por mim do zero, do código ao visual, e a marca também. A logo junta as iniciais de Vitória Gonçalves Passos em uma peça só, com as letras se encaixando como as partes de um sistema bem construído. Desenhei à mão e vetorizei linha por linha.', lp_lead: 'A logo VGP foi desenhada do zero, linha por linha. Este é o histórico dela.', lp_anchors: 'pontos de âncora', lp_colors: 'cores', lp_vector: 'vetorial',
-      cmd_projects: './projetos', cmd_certs: './certificados', svc_dir: 'servicos', svc_deliver: 'o que eu entrego',
+      lp_title: 'Do papel ao vetor', lp_open: 'Ver como a logo nasceu', lp_close: 'Fechar', lp_play: 'animar', pb_k: '// sobre este portfólio', pb_text: 'Este site foi feito por mim do zero, do código ao visual, e a marca também. A logo junta as iniciais de Vitória Gonçalves Passos em uma peça só, com as letras se encaixando como as partes de um sistema bem construído. Desenhei à mão e vetorizei linha por linha.', lp_lead: 'A logo VGP foi desenhada do zero, linha por linha. Este é o histórico dela.', lp_anchors: 'pontos de âncora', lp_colors: 'cores', lp_vector: 'vetorial',
+      cmd_projects: './projetos', cmd_certs: './certificados', svc_dir: 'servicos', svc_deliver: 'o que eu entrego', fx_explorer: 'Explorador', fx_preview: 'pré-visualização',
       about_tab_pro: 'Profissional', about_tab_me: 'Pessoal', about_cmd_pro: 'trabalho', about_cmd_me: 'vida-pessoal',
       expo_k: '// fora do expediente', expo_lead: 'O que faço quando fecho o editor, separado por temas, e o que cada um traz para o meu código.',
       expo_take: 'O que levo para o código', expo_tech: 'técnica', expo_photos: 'fotos', expo_close: 'Fechar',
@@ -87,8 +87,8 @@ export const DATA: PortfolioData = {
       search_ph: 'Search by name, description or tag…', f_cat: 'Category', f_tech: 'Technology', clear: 'Clear filters',
       no_results: 'No projects found. Try another term.', found: 'projects',
       statement: 'I turn complex ideas into simple, fast systems that are ready to grow.',
-      lp_title: 'From paper to vector', lp_open: 'See how the logo was made', lp_close: 'Close', pb_k: '// about this portfolio', pb_text: 'I built this site from scratch, from the code to the visuals, and the brand too. The logo combines the initials of Vitória Gonçalves Passos into a single piece, with the letters fitting together like the parts of a well-built system. I drew it by hand and vectorized it line by line.', lp_lead: 'The VGP logo was drawn from scratch, line by line. This is its history.', lp_anchors: 'anchor points', lp_colors: 'colors', lp_vector: 'vector',
-      cmd_projects: './projects', cmd_certs: './certificates', svc_dir: 'services', svc_deliver: 'what I deliver',
+      lp_title: 'From paper to vector', lp_open: 'See how the logo was made', lp_close: 'Close', lp_play: 'play', pb_k: '// about this portfolio', pb_text: 'I built this site from scratch, from the code to the visuals, and the brand too. The logo combines the initials of Vitória Gonçalves Passos into a single piece, with the letters fitting together like the parts of a well-built system. I drew it by hand and vectorized it line by line.', lp_lead: 'The VGP logo was drawn from scratch, line by line. This is its history.', lp_anchors: 'anchor points', lp_colors: 'colors', lp_vector: 'vector',
+      cmd_projects: './projects', cmd_certs: './certificates', svc_dir: 'services', svc_deliver: 'what I deliver', fx_explorer: 'Explorer', fx_preview: 'preview',
       about_tab_pro: 'Professional', about_tab_me: 'Personal', about_cmd_pro: 'work', about_cmd_me: 'personal-life',
       expo_k: '// off the clock', expo_lead: 'What I do when I close the editor, grouped by theme, and what each one brings to my code.',
       expo_take: 'What I bring to code', expo_tech: 'technique', expo_photos: 'photos', expo_close: 'Close',
@@ -161,8 +161,8 @@ export const DATA: PortfolioData = {
       search_ph: 'Buscar por nombre, descripción o etiqueta…', f_cat: 'Categoría', f_tech: 'Tecnología', clear: 'Limpiar filtros',
       no_results: 'No se encontraron proyectos. Prueba con otro término.', found: 'proyectos',
       statement: 'Convierto ideas complejas en sistemas simples, rápidos y listos para crecer.',
-      lp_title: 'Del papel al vector', lp_open: 'Ver cómo nació el logo', lp_close: 'Cerrar', pb_k: '// sobre este portafolio', pb_text: 'Hice este sitio desde cero, del código a lo visual, y la marca también. El logo une las iniciales de Vitória Gonçalves Passos en una sola pieza, con las letras encajando como las partes de un sistema bien construido. Lo dibujé a mano y lo vectoricé línea por línea.', lp_lead: 'El logo VGP fue dibujado desde cero, línea por línea. Este es su historial.', lp_anchors: 'puntos de anclaje', lp_colors: 'colores', lp_vector: 'vectorial',
-      cmd_projects: './proyectos', cmd_certs: './certificados', svc_dir: 'servicios', svc_deliver: 'lo que entrego',
+      lp_title: 'Del papel al vector', lp_open: 'Ver cómo nació el logo', lp_close: 'Cerrar', lp_play: 'animar', pb_k: '// sobre este portafolio', pb_text: 'Hice este sitio desde cero, del código a lo visual, y la marca también. El logo une las iniciales de Vitória Gonçalves Passos en una sola pieza, con las letras encajando como las partes de un sistema bien construido. Lo dibujé a mano y lo vectoricé línea por línea.', lp_lead: 'El logo VGP fue dibujado desde cero, línea por línea. Este es su historial.', lp_anchors: 'puntos de anclaje', lp_colors: 'colores', lp_vector: 'vectorial',
+      cmd_projects: './proyectos', cmd_certs: './certificados', svc_dir: 'servicios', svc_deliver: 'lo que entrego', fx_explorer: 'Explorador', fx_preview: 'vista previa',
       about_tab_pro: 'Profesional', about_tab_me: 'Personal', about_cmd_pro: 'trabajo', about_cmd_me: 'vida-personal',
       expo_k: '// fuera del horario', expo_lead: 'Lo que hago cuando cierro el editor, separado por temas, y lo que cada uno aporta a mi código.',
       expo_take: 'Lo que llevo al código', expo_tech: 'técnica', expo_photos: 'fotos', expo_close: 'Cerrar',
@@ -312,16 +312,6 @@ export const DATA: PortfolioData = {
         { pt: 'Trabalho em equipe', en: 'Teamwork', es: 'Trabajo en equipo' }
       ],
       photos: ['assets/personal/jogo-the-last-of-us.webp', 'assets/personal/jogo-pc.webp']
-    },
-    {
-      t: { pt: 'Coleção', en: 'Collection', es: 'Colección' },
-      tech: { pt: 'Harry Potter e Stranger Things', en: 'Harry Potter and Stranger Things', es: 'Harry Potter y Stranger Things' },
-      d: { pt: 'Personagens de Harry Potter e Stranger Things morando numa estante em colmeia.', en: 'Harry Potter and Stranger Things characters living on a honeycomb shelf.', es: 'Personajes de Harry Potter y Stranger Things viviendo en un estante de panal.' },
-      gains: [
-        { pt: 'Organização', en: 'Organization', es: 'Organización' },
-        { pt: 'Curiosidade', en: 'Curiosity', es: 'Curiosidad' }
-      ],
-      photos: ['assets/personal/colecao-funkos.webp']
     }
   ],
 

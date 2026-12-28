@@ -40,7 +40,8 @@ const STEPS: Step[] = [
  * À esquerda os commits (etapas); à direita uma prancheta que mostra a logo naquela etapa:
  * esboço a lápis → grade e linhas-guia → vetor com âncoras e alças → formas → cor e versões.
  * Fica dentro do Sobre, recolhida: o botão "Do papel ao vetor" do Sobre abre este painel para baixo.
- * Ao abrir, passa sozinho pelas etapas até a pessoa escolher uma (ou se ela prefere menos movimento).
+ * Ao abrir, passa sozinho pelas etapas até a pessoa clicar numa etapa; o botão "animar" recomeça.
+ * Passar o mouse não pausa: ao abrir, a página rola e o cursor costuma cair sobre a lista, o que travava na etapa 1.
  */
 @Component({
   selector: 'app-logo-process',
@@ -56,7 +57,7 @@ const STEPS: Step[] = [
             <p class="lp-lead">{{ i18n.t('lp_lead') }}</p>
           </div>
         <div class="lp">
-          <ol class="lp-log" role="tablist" [attr.aria-label]="i18n.t('lp_title')" (mouseenter)="pause()">
+          <ol class="lp-log" role="tablist" [attr.aria-label]="i18n.t('lp_title')">
             @for (s of steps; track s.hash; let i = $index) {
               <li>
                 <button type="button" role="tab" [id]="'lp-tab-' + i" aria-controls="lp-board"
@@ -72,10 +73,13 @@ const STEPS: Step[] = [
           </ol>
 
           <figure class="lp-board" id="lp-board" role="tabpanel" [attr.aria-labelledby]="'lp-tab-' + step()" [attr.data-step]="step()">
-            <div class="lp-top mono" aria-hidden="true">
-              <span>logo.svg</span>
-              <span class="lp-tool">{{ i18n.tr(steps[step()].tool) }}</span>
+            <div class="lp-top mono">
+              <span aria-hidden="true">logo.svg</span>
+              <span class="lp-tool" aria-hidden="true">{{ i18n.tr(steps[step()].tool) }}</span>
               <span>{{ step() + 1 }}/{{ steps.length }}</span>
+              @if (!playing()) {
+                <button type="button" class="lp-play" (click)="play()">▶ {{ i18n.t('lp_play') }}</button>
+              }
             </div>
             <div class="lp-canvas">
               <svg [attr.viewBox]="'0 0 ' + geo.w + ' ' + geo.h" role="img" [attr.aria-label]="'Logo VGP — ' + i18n.tr(steps[step()].t)">
@@ -149,6 +153,8 @@ export class LogoProcess {
   /** aberto pelo botão do Sobre */
   readonly open = input(false);
   private timer: ReturnType<typeof setInterval> | null = null;
+  /** passando sozinho pelas etapas */
+  protected readonly playing = signal(false);
 
   constructor() {
     inject(DestroyRef).onDestroy(() => this.pause());
@@ -162,16 +168,24 @@ export class LogoProcess {
           this.step.set(STEPS.length - 1);
           return;
         }
-        this.step.set(0);
-        this.timer = setInterval(() => this.step.update((s) => (s + 1) % STEPS.length), 1500);
+        this.play();
       });
     });
+  }
+
+  /** recomeça do esboço e passa sozinho pelas etapas (só para quando a pessoa escolhe uma etapa) */
+  protected play(): void {
+    this.pause();
+    this.step.set(0);
+    this.playing.set(true);
+    this.timer = setInterval(() => this.step.update((s) => (s + 1) % STEPS.length), 1500);
   }
 
   /** para a passagem automática (quando a pessoa interage) */
   protected pause(): void {
     if (this.timer) clearInterval(this.timer);
     this.timer = null;
+    this.playing.set(false);
   }
 
   protected go(i: number): void {
