@@ -251,23 +251,23 @@ export const DATA: PortfolioData = {
     {
       t: { pt: 'Exposições', en: 'Exhibitions', es: 'Exposiciones' },
       tech: { pt: 'museus e mostras imersivas', en: 'museums and immersive shows', es: 'museos y muestras inmersivas' },
-      d: { pt: 'Museus e exposições, como a do Van Gogh, são onde recarrego a criatividade e o repertório visual.', en: 'Museums and exhibitions, like the Van Gogh one, are where I recharge my creativity and visual references.', es: 'Los museos y las exposiciones, como la de Van Gogh, son donde recargo la creatividad y el repertorio visual.' },
+      d: { pt: 'De mostras imersivas, como a do Van Gogh, a museus de história natural e de cultura japonesa: é onde recarrego a criatividade e o repertório visual.', en: 'From immersive shows, like the Van Gogh one, to natural history and Japanese culture museums: this is where I recharge my creativity and visual references.', es: 'De muestras inmersivas, como la de Van Gogh, a museos de historia natural y de cultura japonesa: es donde recargo la creatividad y el repertorio visual.' },
       gains: [
         { pt: 'Repertório visual', en: 'Visual references', es: 'Repertorio visual' },
         { pt: 'Criatividade', en: 'Creativity', es: 'Creatividad' }
       ],
-      photos: ['assets/personal/exposicao-van-gogh.webp']
+      photos: ['assets/personal/exposicao-van-gogh.webp', 'assets/personal/museu-dinossauro.webp', 'assets/personal/museu-gorila.webp', 'assets/personal/exposicao-samurai.webp']
     },
     {
-      t: { pt: 'Cerâmica', en: 'Ceramics', es: 'Cerámica' },
-      tech: { pt: 'argila, tinta acrílica e verniz', en: 'clay, acrylic paint and varnish', es: 'arcilla, pintura acrílica y barniz' },
-      d: { pt: 'Modelar peças à mão (pratos, porta-joias, paletas) ensina paciência, atenção aos detalhes e a refazer até ficar bom.', en: 'Hand-building pieces (plates, jewelry dishes, palettes) teaches me patience, attention to detail and to redo it until it is right.', es: 'Modelar piezas a mano (platos, joyeros, paletas) enseña paciencia, atención a los detalles y a rehacer hasta que quede bien.' },
+      t: { pt: 'Arte e cerâmica', en: 'Art & ceramics', es: 'Arte y cerámica' },
+      tech: { pt: 'argila, tinta acrílica, lápis de cor e caneta digital', en: 'clay, acrylic paint, colored pencils and digital pen', es: 'arcilla, pintura acrílica, lápices de colores y lápiz digital' },
+      d: { pt: 'Modelar peças à mão e desenhar, do papel ao tablet, treina o olhar para proporção, luz e composição, e a paciência de refazer até ficar bom.', en: 'Hand-building pieces and drawing, from paper to tablet, trains my eye for proportion, light and composition, and the patience to redo it until it is right.', es: 'Modelar piezas a mano y dibujar, del papel a la tableta, entrena la mirada para la proporción, la luz y la composición, y la paciencia de rehacer hasta que quede bien.' },
       gains: [
         { pt: 'Paciência', en: 'Patience', es: 'Paciencia' },
-        { pt: 'Atenção aos detalhes', en: 'Attention to detail', es: 'Atención a los detalles' },
+        { pt: 'Olhar de design', en: 'Design eye', es: 'Ojo de diseño' },
         { pt: 'Melhorar a cada versão', en: 'Improving with every version', es: 'Mejorar con cada versión' }
       ],
-      photos: ['assets/personal/ceramica-pratos.webp', 'assets/personal/ceramica-porta-joias.webp', 'assets/personal/ceramica-paleta-controle.webp', 'assets/personal/ceramica-tentaculo.webp']
+      photos: ['assets/personal/ceramica-pratos.webp', 'assets/personal/desenhos.webp', 'assets/personal/ceramica-paleta-controle.webp', 'assets/personal/ceramica-tentaculo.webp']
     },
     {
       t: { pt: 'Livros', en: 'Books', es: 'Libros' },
@@ -292,17 +292,6 @@ export const DATA: PortfolioData = {
       photos: ['assets/personal/corrida.webp', 'assets/personal/medalha-senna-racing-day.webp', 'assets/personal/academia.webp', 'assets/personal/pilates.webp']
     },
     {
-      t: { pt: 'Desenho e ilustração', en: 'Drawing & illustration', es: 'Dibujo e ilustración' },
-      tech: { pt: 'lápis de cor, grafite e caneta digital', en: 'colored pencils, graphite and digital pen', es: 'lápices de colores, grafito y lápiz digital' },
-      d: { pt: 'Do papel ao tablet: retratos, estudos e ilustrações que treinam o olhar para proporção, luz e composição.', en: 'From paper to tablet: portraits, studies and illustrations that train my eye for proportion, light and composition.', es: 'Del papel a la tableta: retratos, estudios e ilustraciones que entrenan la mirada para la proporción, la luz y la composición.' },
-      gains: [
-        { pt: 'Olhar de design', en: 'Design eye', es: 'Ojo de diseño' },
-        { pt: 'Precisão', en: 'Precision', es: 'Precisión' },
-        { pt: 'Criatividade', en: 'Creativity', es: 'Creatividad' }
-      ],
-      photos: ['assets/personal/desenhos.webp', 'assets/personal/ilustracao-gato.webp']
-    },
-    {
       t: { pt: 'Jogos', en: 'Games', es: 'Videojuegos' },
       tech: { pt: 'PS5 e PC', en: 'PS5 and PC', es: 'PS5 y PC' },
       d: { pt: 'Jogar exercita estratégia, resolução de problemas e trabalho em equipe.', en: 'Gaming exercises strategy, problem solving and teamwork.', es: 'Jugar ejercita la estrategia, la resolución de problemas y el trabajo en equipo.' },
@@ -311,7 +300,18 @@ export const DATA: PortfolioData = {
         { pt: 'Pensamento estratégico', en: 'Strategic thinking', es: 'Pensamiento estratégico' },
         { pt: 'Trabalho em equipe', en: 'Teamwork', es: 'Trabajo en equipo' }
       ],
-      photos: ['assets/personal/jogo-the-last-of-us.webp', 'assets/personal/jogo-pc.webp']
+      photos: ['assets/personal/jogo-the-last-of-us.webp', 'assets/personal/jogo-the-last-of-us-2.webp', 'assets/personal/jogo-cyberpunk.webp', 'assets/personal/jogo-pc.webp']
+    },
+    {
+      t: { pt: 'Cinema', en: 'Movies', es: 'Cine' },
+      tech: { pt: 'estreias na tela grande', en: 'premieres on the big screen', es: 'estrenos en la pantalla grande' },
+      d: { pt: 'Ver filmes na tela grande é como eu desligo de verdade, e boas histórias mostram como cada detalhe de imagem e som constrói uma experiência.', en: 'Watching movies on the big screen is how I truly switch off, and good stories show how every detail of image and sound builds an experience.', es: 'Ver películas en la pantalla grande es como desconecto de verdad, y las buenas historias muestran cómo cada detalle de imagen y sonido construye una experiencia.' },
+      gains: [
+        { pt: 'Narrativa', en: 'Storytelling', es: 'Narrativa' },
+        { pt: 'Foco na experiência', en: 'Experience focus', es: 'Enfoque en la experiencia' },
+        { pt: 'Atenção aos detalhes', en: 'Attention to detail', es: 'Atención a los detalles' }
+      ],
+      photos: ['assets/personal/cinema-x-men.webp', 'assets/personal/cinema-jogos-vorazes.webp', 'assets/personal/cinema-epico.webp', 'assets/personal/cinema-deserto.webp']
     }
   ],
 
@@ -791,7 +791,7 @@ export const DATA: PortfolioData = {
     { k: ['formação', 'formacao', 'formación', 'faculdade', 'universidad', 'fatec', 'education', 'study', 'estud'], a: { pt: 'Tecnóloga em Análise e Desenvolvimento de Sistemas pela FATEC Ferraz de Vasconcelos e técnica em Desenvolvimento de Sistemas pela ETEC Guaianases.', en: 'Systems Analysis and Development degree from FATEC Ferraz de Vasconcelos and a Systems Development technical diploma from ETEC Guaianases.', es: 'Tecnóloga en Análisis y Desarrollo de Sistemas por FATEC Ferraz de Vasconcelos y técnica en Desarrollo de Sistemas por ETEC Guaianases.' } },
     { k: ['inglês', 'ingles', 'inglés', 'english', 'idioma', 'language', 'espanhol', 'español'], a: { pt: 'Inglês B2 (New York Institute of Technology · ELS) e espanhol básico.', en: 'English B2 (New York Institute of Technology · ELS) and basic Spanish.', es: 'Inglés B2 (New York Institute of Technology · ELS) y español básico.' } },
     { k: ['design', 'figma', 'ux', 'logo'], a: { pt: 'Ela também cria protótipos UX/UI no Figma e identidades visuais com logotipos vetorizados.', en: 'She also creates UX/UI prototypes in Figma and visual identities with vector logos.', es: 'También crea prototipos UX/UI en Figma e identidades visuales con logotipos vectorizados.' } },
-    { k: ['hobby', 'hobbies', 'pasatiempo', 'academia', 'gym', 'gimnasio', 'jogo', 'game', 'juego', 'cerâmica', 'ceramic', 'cerámica', 'livro', 'book', 'libro'], a: { pt: 'Fora do código: academia, jogos, cerâmica e livros.', en: 'Beyond code: the gym, games, ceramics and books.', es: 'Fuera del código: gimnasio, videojuegos, cerámica y libros.' } }
+    { k: ['hobby', 'hobbies', 'pasatiempo', 'academia', 'gym', 'gimnasio', 'jogo', 'game', 'juego', 'cerâmica', 'ceramic', 'cerámica', 'livro', 'book', 'libro', 'arte', 'art', 'desenho', 'drawing', 'dibujo', 'cinema', 'filme', 'movie', 'película', 'cine', 'museu', 'museum', 'museo'], a: { pt: 'Fora do código: academia, jogos, cinema, museus, arte, cerâmica e livros.', en: 'Beyond code: the gym, games, movies, museums, art, ceramics and books.', es: 'Fuera del código: gimnasio, videojuegos, cine, museos, arte, cerámica y libros.' } }
   ],
   suggestions: {
     pt: ['Qual a experiência com microsserviços?', 'Trabalha como freelancer?', 'Qual a stack principal?'],

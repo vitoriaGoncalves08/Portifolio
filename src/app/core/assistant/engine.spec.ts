@@ -20,7 +20,7 @@ describe('AssistantEngine (Dúvidas? offline)', () => {
   it('entende palavras coladas e sem acento', () => {
     expect(ask(engine, 'springboot').text).toMatch(/Spring Boot/);
     expect(ask(engine, 'microservisos').text).toMatch(/SAGA|microsservi/i);
-    expect(ask(engine, 'ceramica').text).toMatch(/Cerâmica/);
+    expect(ask(engine, 'ceramica').text).toMatch(/cerâmica/i);
   });
 
   it('responde sobre um projeto e lembra do assunto', () => {
