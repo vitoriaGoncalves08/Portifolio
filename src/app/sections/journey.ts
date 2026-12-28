@@ -3,7 +3,6 @@ import { I18nService } from '../core/i18n.service';
 import { ScrollFxService } from '../core/scroll-fx.service';
 import { DATA } from '../data/portfolio.data';
 import { BRANDS } from '../shared/brands';
-import { Cmd } from '../shared/cmd';
 import { RevealDirective } from '../shared/reveal.directive';
 
 type Tab = 'all' | 'work' | 'edu';
@@ -23,16 +22,24 @@ const startOf = (w: string) => +(w.match(/\d{4}/)?.[0] ?? 0);
  */
 @Component({
   selector: 'app-journey',
-  imports: [Cmd, RevealDirective],
+  imports: [RevealDirective],
   template: `
     <section id="journey" class="sec alt">
       <div class="wrap">
         <h2 appReveal>{{ i18n.t('nav_journey') }}</h2>
-        <app-cmd c="git log" a="--oneline --graph" />
-        <div class="tabs" appReveal>
-          @for (k of tabs; track k) {
-            <button type="button" [class.on]="tab() === k" (click)="tab.set(k)">{{ i18n.t('tl_' + k) }}</button>
-          }
+        <!-- mesmas abas do Sobre: cada filtro é uma "branch" -->
+        <div class="about-switch" appReveal>
+          <div class="pill-tabs" role="tablist" [attr.aria-label]="i18n.t('nav_journey')" [style.--n]="tabs.length">
+            <span class="pill-ind" [style.--i]="tabs.indexOf(tab())" aria-hidden="true"></span>
+            @for (k of tabs; track k) {
+              <button type="button" role="tab" [id]="'tl-tab-' + k" aria-controls="timeline"
+                      [attr.aria-selected]="tab() === k" [attr.tabindex]="tab() === k ? 0 : -1"
+                      (click)="tab.set(k)" (keydown.arrowright)="move(1)" (keydown.arrowleft)="move(-1)">
+                {{ i18n.t('tl_' + k) }}
+              </button>
+            }
+          </div>
+          <code class="git mono" aria-hidden="true">$ git checkout <b>{{ i18n.t('tl_cmd_' + tab()) }}</b><i class="caret"></i></code>
         </div>
         <ol class="tl" id="timeline">
           @for (i of items(); track i.key; let n = $index) {
@@ -81,6 +88,12 @@ export class Journey {
   private readonly fx = inject(ScrollFxService);
   protected readonly tabs: Tab[] = ['all', 'work', 'edu'];
   protected readonly tab = signal<Tab>('all');
+
+  protected move(step: number): void {
+    const i = (this.tabs.indexOf(this.tab()) + step + this.tabs.length) % this.tabs.length;
+    this.tab.set(this.tabs[i]);
+    document.getElementById('tl-tab-' + this.tabs[i])?.focus();
+  }
   /** cards abertos em "Saiba mais" (todos começam fechados) */
   private readonly opened = signal<Set<string>>(new Set());
 

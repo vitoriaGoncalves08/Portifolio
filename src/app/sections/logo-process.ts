@@ -163,7 +163,7 @@ export class LogoProcess {
           return;
         }
         this.step.set(0);
-        this.timer = setInterval(() => this.step.update((s) => (s + 1) % STEPS.length), 2400);
+        this.timer = setInterval(() => this.step.update((s) => (s + 1) % STEPS.length), 1500);
       });
     });
   }

@@ -25,8 +25,8 @@ type Tab = 'pro' | 'me';
         <h2 appReveal>{{ i18n.t('nav_about') }}</h2>
 
         <div class="about-switch" appReveal [revealIndex]="1">
-          <div class="pill-tabs" role="tablist" [attr.aria-label]="i18n.t('nav_about')">
-            <span class="pill-ind" [class.right]="tab() === 'me'" aria-hidden="true"></span>
+          <div class="pill-tabs" role="tablist" [attr.aria-label]="i18n.t('nav_about')" [style.--n]="tabs.length">
+            <span class="pill-ind" [style.--i]="tabs.indexOf(tab())" aria-hidden="true"></span>
             @for (t of tabs; track t) {
               <button type="button" role="tab" [id]="'about-tab-' + t" [attr.aria-controls]="'about-panel-' + t"
                       [attr.aria-selected]="tab() === t" [attr.tabindex]="tab() === t ? 0 : -1"
